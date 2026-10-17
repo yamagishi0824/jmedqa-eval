@@ -220,6 +220,18 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "prompt_style": "answer_line", "reasoning": "think_tag",
         },
     },
+    # V4.1-Flash-1017: a minor update of V4.1-Flash (same config). Card: temperature=1.0, top_p=1.0.
+    # No Jinja chat template is shipped; vLLM's tokenizer_mode=deepseek_v41 builds the prompt.
+    "deepseek_v41_1017": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"thinking": True, "reasoning_effort": "high"},
+            "sampling": {"temperature": 1.0, "top_p": 1.0},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {"tokenizer_mode": "deepseek_v41"},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
     # ── Qwen3 2507 ───────────────────────────────────────────────────────────
     # *-Thinking-2507: T=0.6, top_p=0.95, top_k=20, min_p=0; the template always opens <think>.
     "qwen3_2507": {
@@ -436,6 +448,60 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "sampling": {"temperature": 0.6, "top_p": 0.9},
             "max_tokens": 32768, "max_model_len": 36864,
             "llm_kwargs": {},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # ── Qwen3-VL (Qwen/Qwen3-VL-*-Instruct / -Thinking) ─────────────────────
+    # generation_config and the card's values for VL tasks (also used for the text-only runs).
+    "qwen3vl_instruct": {
+        "nothink": {
+            "system_prompt": None,
+            "chat_template_kwargs": {},
+            "sampling": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "presence_penalty": 1.5, "repetition_penalty": 1.0},
+            "max_tokens": 32768, "max_model_len": 36864,
+            "llm_kwargs": {},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    "qwen3vl_thinking": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {},
+            "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "presence_penalty": 0.0, "repetition_penalty": 1.0},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # ── InternVL3 (OpenGVLab/InternVL3-*, Qwen2.5-based LLM, 32k context) ────
+    # The card only shows values in a code example -> no recommendation (temperature 0).
+    "internvl3": {
+        "nothink": {
+            "system_prompt": None,
+            "chat_template_kwargs": {},
+            "sampling": {"temperature": 0.8, "top_p": 0.8, "top_k": 40},
+            "max_tokens": 28672, "max_model_len": 32768,
+            "llm_kwargs": {"trust_remote_code": True},
+            "official_recommended": False, "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # ── InternVL3.5 (OpenGVLab/InternVL3_5-*) ───────────────────────────────
+    # Card: evaluated in thinking mode with R1_SYSTEM_PROMPT, do_sample=True, temperature=0.6.
+    "internvl35": {
+        "think": {
+            "system_prompt": (
+                "You are an AI assistant that rigorously follows this response protocol:\n\n"
+                "1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason "
+                "through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n"
+                "2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the "
+                "answer from the think section with a newline.\n\n"
+                "Ensure that the thinking process is thorough but remains focused on the query. The final answer should be "
+                "standalone and not reference the thinking section."
+            ),
+            "chat_template_kwargs": {},
+            "sampling": {"temperature": 0.6},
+            "max_tokens": 32768, "max_model_len": 40960,
+            "llm_kwargs": {"trust_remote_code": True},
             "prompt_style": "answer_line", "reasoning": "think_tag",
         },
     },

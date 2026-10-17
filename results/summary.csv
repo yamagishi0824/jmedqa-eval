@@ -1,48 +1,79 @@
 ﻿model,display_name,mode,category,subgroup,family,sampling,n_questions,acc_original,acc_no_image,acc_image,answer_line_rate,extraction_success,truncated,reasoning_tokens_median,content_tokens_median,total_params_B,active_params_B,acc_original_2026,acc_image_2026,groups
+DeepSeek-V4.1-Flash-1017,DeepSeek-V4.1-Flash-1017,think,General,General,DeepSeek,official,3581,0.9587,0.9528,0.9679,1.0,1.0,0,200,81,552,16,0.9575,0.9625,"core,deepseek"
 DeepSeek-V4-Flash-0731,DeepSeek-V4-Flash-0731,think,General,General,DeepSeek,official,3581,0.9517,0.9509,,0.9997,0.9997,0,370,47,284,13,0.9475,,"core,deepseek"
 DeepSeek-V4.1-Flash,DeepSeek-V4.1-Flash,think,General,General,DeepSeek,official,3581,0.9509,0.9475,0.9584,1.0,1.0,0,249,74,552,16,0.96,0.97,"core,deepseek"
 Qwen3.8-Flash-Next,Qwen3.8-Flash-Next,think,General,General,Qwen3.8,official,3581,0.9469,0.9469,0.9592,1.0,1.0,0,545,107,180,6,0.945,0.9525,"core,qwen"
 gemma-4-31B-it,gemma-4-31B-it,think,General,General,Gemma 4,official,3581,0.945,0.9422,0.9545,1.0,1.0,0,800,356,31.3,31.3,0.965,0.96,"core,gemma"
+Qwen3.5-397B-A17B,Qwen3.5-397B-A17B,think,General,General,Qwen3.5,official,3581,0.9436,0.9405,0.9587,0.9994,0.9994,2,1636,397,397,17,0.94,0.95,vlm
 GLM-4.7,GLM-4.7,think,General,General,GLM,official,3581,0.9402,0.938,,0.9992,0.9992,0,1437,389,355,32,0.9475,,
 DeepSeek-V3.2,DeepSeek-V3.2,think,General,General,DeepSeek,official,3581,0.9374,0.9316,,0.9994,1.0,0,642,96,671,37,0.955,,"core,deepseek"
+Qwen3.5-122B-A10B,Qwen3.5-122B-A10B,think,General,General,Qwen3.5,official,3581,0.9374,0.9319,0.9486,1.0,1.0,0,2107,418,122,10,0.9475,0.9525,vlm
 gemma-4-26B-A4B-it,gemma-4-26B-A4B-it,think,General,General,Gemma 4,official,3581,0.9366,0.9333,0.9486,0.9997,0.9997,1,1470,383,25.8,3.8,0.95,0.95,"core,gemma"
+Qwen3.5-27B,Qwen3.5-27B,think,General,General,Qwen3.5,official,3581,0.9266,0.924,0.9372,0.9997,0.9997,0,2060,393,27,27,0.93,0.94,vlm
 Qwen3-235B-A22B-Thinking-2507,Qwen3-235B-A22B-Thinking-2507,think,General,General,Qwen3,official,3581,0.9243,0.9226,,1.0,1.0,0,913,314,235.1,22,0.93,,"core,qwen,baseline"
 Qwen3.8-27B,Qwen3.8-27B,think,General,General,Qwen3.8,official,3581,0.924,0.9207,0.9363,0.9992,0.9992,3,714,120,27.8,27.8,0.925,0.95,"core,qwen"
 Weblab-MedLLM-Qwen3-235B-Thinking,Weblab-MedLLM-Qwen3-235B-Thinking,think,Medical,Medical (NEDO),Qwen3,greedy,3581,0.9238,0.9213,,1.0,1.0,0,906,336,235.1,22,0.935,,nedo
 Weblab-MedLLM-GLM-4.7,Weblab-MedLLM-GLM-4.7,think,Medical,Medical (NEDO),GLM,greedy,3581,0.9238,0.9213,,0.9908,0.9911,27,1036,291,355,32,0.9325,,nedo
+Qwen3-VL-235B-A22B-Thinking,Qwen3-VL-235B-A22B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.9235,0.9226,0.9333,1.0,1.0,0,710,262,236,22,0.9225,0.9225,vlm
 Qwen3-235B-A22B-Thinking-2507,Qwen3-235B-A22B-Thinking-2507,think,General,General,Qwen3,greedy,3581,0.9221,0.9173,,1.0,1.0,0,884,313,235.1,22,0.93,,t0cmp
+Qwen3.5-35B-A3B,Qwen3.5-35B-A3B,think,General,General,Qwen3.5,official,3581,0.9221,0.9207,0.9333,0.9997,0.9997,0,2308,431,35,3,0.9375,0.95,vlm
+Qwen3.6-27B,Qwen3.6-27B,think,General,General,Qwen3.6,official,3581,0.9221,0.9173,0.9268,0.9997,0.9997,1,1760,325,27,27,0.9425,0.935,vlm
+Qwen3.6-35B-A3B,Qwen3.6-35B-A3B,think,General,General,Qwen3.6,official,3581,0.9176,0.914,0.9263,0.9994,0.9994,1,1761,266,35,3,0.9275,0.925,vlm
+GPT-OSS-Swallow-120B-RL-v0.1-effort-high,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9157,0.9059,,0.9986,0.9986,1,492,179,116.8,5.1,0.9325,,"effort,swallow"
 GPT-OSS-Swallow-120B-RL-v0.1,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9148,0.9067,,0.9983,0.9983,1,483,177,116.8,5.1,0.9525,,"baseline,swallow"
 Qwen3-235B-A22B-Instruct-2507,Qwen3-235B-A22B-Instruct-2507,nothink,General,General,Qwen3,official,3581,0.9134,0.907,,1.0,1.0,0,0,445,235.1,22,0.92,,"v1,qwen"
-Llama-4-Maverick-17B-128E-Instruct,Llama-4-Maverick-17B-128E-Instruct,nothink,General,General,Llama,official,3581,0.9109,0.907,,0.9841,1.0,0,0,528,402,17,0.915,,"v1,llama"
+GPT-OSS-Swallow-120B-RL-v0.1-effort-low,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9118,0.9087,,0.9986,0.9986,2,451,184,116.8,5.1,0.935,,"effort,swallow"
+Llama-4-Maverick-17B-128E-Instruct,Llama-4-Maverick-17B-128E-Instruct,nothink,General,General,Llama,official,3581,0.9109,0.907,0.9134,0.9841,1.0,0,0,528,402,17,0.915,0.9075,"v1,llama"
 Weblab-MedLLM-gpt-oss-120b,Weblab-MedLLM-gpt-oss-120b,think,Medical,Medical (NEDO),gpt-oss,greedy,3581,0.9106,0.9031,,0.9911,0.9997,1,438,182,116.8,5.1,0.935,,nedo
 sip-jmed-llm-4-33b-dev-1005,sip-jmed-llm-4-33b-dev-1005,think,Medical,Medical (SIP),llm-jp-4,greedy,3581,0.9067,0.9014,,0.9738,0.9941,1,327,65,33.2,33.2,0.93,,sip
+Weblab-MedLLM-gpt-oss-120b-effort-high,Weblab-MedLLM-gpt-oss-120b,think,Medical,Medical (NEDO),gpt-oss,greedy,3581,0.9056,0.8997,,0.9872,0.9927,23,1211,215,116.8,5.1,0.9275,,effort
+InternVL3_5-241B-A28B,InternVL3_5-241B-A28B,think,General,General,InternVL3.5,official,3581,0.9056,0.9009,0.9151,0.9994,0.9997,37,615,3,241,28,0.92,0.9175,vlm
 gpt-oss-120b-effort-high,gpt-oss-120b,think,General,General,gpt-oss,official,3581,0.9042,0.8964,,0.9927,0.9989,0,1148,109,116.8,5.1,0.93,,"effort,gptoss"
 Medical-GPT-OSS-Swallow-120B,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical (NEDO),gpt-oss,official,3581,0.902,0.8908,,0.9969,0.9978,0,334,107,116.8,5.1,0.92,,nedo
+Qwen3-VL-235B-A22B-Instruct,Qwen3-VL-235B-A22B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.9017,0.8944,0.9081,0.9994,0.9997,1,0,406,236,22,0.9175,0.9075,vlm
 GPT-OSS-Swallow-120B-SFT-v0.1,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9011,0.8903,,0.9953,0.9983,0,248,63,116.8,5.1,0.9425,,"v1,swallow"
+Medical-GPT-OSS-Swallow-120B-effort-low,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical (NEDO),gpt-oss,official,3581,0.8997,0.8911,,0.9972,0.998,0,311,103,116.8,5.1,0.925,,effort
+GPT-OSS-Swallow-120B-SFT-v0.1-effort-high,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8967,0.8866,,0.9964,0.9986,0,253,64,116.8,5.1,0.9275,,"effort,swallow"
+GPT-OSS-Swallow-120B-SFT-v0.1-effort-low,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8961,0.8877,,0.995,0.9978,0,224,63,116.8,5.1,0.9375,,"effort,swallow"
+Medical-GPT-OSS-Swallow-120B-effort-high,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical (NEDO),gpt-oss,official,3581,0.895,0.8908,,0.9964,0.9972,1,341,108,116.8,5.1,0.9075,,effort
+Qwen3-VL-32B-Thinking,Qwen3-VL-32B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.8936,0.893,0.907,1.0,1.0,0,974,262,33.4,33.4,0.9075,0.91,vlm
 gpt-oss-120b,gpt-oss-120b,think,General,General,gpt-oss,greedy,3581,0.8922,0.8863,,0.9712,0.9989,0,291,81,116.8,5.1,0.895,,t0cmp
+Qwen3.5-9B,Qwen3.5-9B,think,General,General,Qwen3.5,official,3581,0.8875,0.883,0.888,1.0,1.0,0,3401,456,9,9,0.8925,0.8875,vlm
 gemma-4-12B-it,gemma-4-12B-it,think,General,General,Gemma 4,official,3581,0.8861,0.8875,0.8956,0.9992,0.9992,3,1514,368,12.0,12.0,0.8825,0.885,"core,gemma"
 gpt-oss-120b,gpt-oss-120b,think,General,General,gpt-oss,official,3581,0.8858,0.8813,,0.9821,0.9989,0,316,85,116.8,5.1,0.91,,"baseline,compare,gptoss"
+Weblab-MedLLM-gpt-oss-120b-effort-low,Weblab-MedLLM-gpt-oss-120b,think,Medical,Medical (NEDO),gpt-oss,greedy,3581,0.8847,0.8791,,0.9919,0.9997,0,80,197,116.8,5.1,0.915,,effort
 Medical-Qwen3-Swallow-30B-A3B,Medical-Qwen3-Swallow-30B-A3B,think,Medical,Medical (NEDO),Qwen3,official,3581,0.8813,0.8769,,0.9891,0.9975,3,233,5,30.5,3.3,0.9075,,nedo
 Qwen3-Swallow-32B-RL-v0.2,Qwen3-Swallow-32B-RL-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.881,0.8769,,0.9961,0.9978,1,401,155,32.8,32.8,0.8825,,"baseline,swallow"
+Qwen3-VL-30B-A3B-Thinking,Qwen3-VL-30B-A3B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.8796,0.8769,0.8849,0.9983,1.0,0,1207,285,31.1,3.0,0.92,0.9125,vlm
 llm-jp-4.1-33b-thinking-effort-high,llm-jp-4.1-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8791,0.8757,,0.9933,0.9933,12,963,3,33.2,33.2,0.8975,,"effort,llmjp"
 Qwen3-30B-A3B-Thinking-2507,Qwen3-30B-A3B-Thinking-2507,think,General,General,Qwen3,official,3581,0.8757,0.8718,,1.0,1.0,0,1069,300,30.5,3.3,0.8725,,"compare,v1,qwen"
 llm-jp-4.1-33b-thinking,llm-jp-4.1-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8741,0.8729,,0.9958,0.9958,0,273,7,33.2,33.2,0.915,,llmjp
 Qwen3-Swallow-30B-A3B-RL-v0.2,Qwen3-Swallow-30B-A3B-RL-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.8715,0.8685,,0.9969,0.9986,4,464,131,30.5,3.3,0.905,,"baseline,swallow"
+GPT-OSS-Swallow-20B-RL-v0.1-effort-high,GPT-OSS-Swallow-20B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8679,0.8615,,0.9891,0.9911,35,660,120,20.9,3.6,0.89,,"effort,swallow"
 GPT-OSS-Swallow-20B-RL-v0.1,GPT-OSS-Swallow-20B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8674,0.8643,,0.9897,0.9916,30,657,118,20.9,3.6,0.8875,,"v1,swallow"
 Qwen3-Swallow-32B-SFT-v0.2,Qwen3-Swallow-32B-SFT-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.866,0.8665,,0.9966,0.9992,0,233,32,32.8,32.8,0.875,,"v1,swallow"
+GPT-OSS-Swallow-20B-RL-v0.1-effort-low,GPT-OSS-Swallow-20B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.866,0.8623,,0.9874,0.9891,37,648,118,20.9,3.6,0.905,,"effort,swallow"
+Qwen3-VL-32B-Instruct,Qwen3-VL-32B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.866,0.866,0.8721,0.9978,0.9983,2,0,443,33.4,33.4,0.895,0.8925,vlm
 llm-jp-4-33b-thinking-effort-high,llm-jp-4-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8609,0.8534,,0.9849,0.9886,25,3610,339,33.2,33.2,0.885,,"effort,llmjp"
-Llama-4-Scout-17B-16E-Instruct,Llama-4-Scout-17B-16E-Instruct,nothink,General,General,Llama,official,3581,0.8598,0.857,,0.9629,1.0,0,0,458,109,17,0.8825,,"v1,llama"
+Llama-4-Scout-17B-16E-Instruct,Llama-4-Scout-17B-16E-Instruct,nothink,General,General,Llama,official,3581,0.8598,0.857,0.8671,0.9629,1.0,0,0,458,109,17,0.8825,0.8975,"v1,llama"
 Qwen3-32B,Qwen3-32B (think),think,General,General,Qwen3,official,3581,0.8556,0.8517,,0.9983,0.9986,5,595,3,32.8,32.8,0.88,,"baseline,compare,qwen"
 llm-jp-4-33b-thinking,llm-jp-4-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8551,0.847,,0.998,0.998,2,1154,206,33.2,33.2,0.88,,"core,llmjp"
 gpt-oss-120b-effort-low,gpt-oss-120b,think,General,General,gpt-oss,official,3581,0.852,0.8431,,0.9805,0.9975,0,66,85,116.8,5.1,0.905,,"effort,gptoss"
 Qwen3-Swallow-30B-A3B-SFT-v0.2,Qwen3-Swallow-30B-A3B-SFT-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.8481,0.8442,,0.971,0.9983,2,239,5,30.5,3.3,0.8725,,"v1,swallow"
 gpt-oss-20b-effort-high,gpt-oss-20b,think,General,General,gpt-oss,official,3581,0.8478,0.8358,,0.9777,0.9961,0,1585,49,20.9,3.6,0.86,,"effort,gptoss"
 GPT-OSS-Swallow-20B-SFT-v0.1,GPT-OSS-Swallow-20B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8456,0.8378,,0.9698,0.9997,0,241,40,20.9,3.6,0.875,,"v1,swallow"
+Qwen3.5-4B,Qwen3.5-4B,think,General,General,Qwen3.5,official,3581,0.8447,0.8456,0.8316,0.9983,0.9986,0,3990,414,4,4,0.8425,0.835,vlm
 Qwen3-30B-A3B,Qwen3-30B-A3B (think),think,General,General,Qwen3,official,3581,0.8442,0.845,,1.0,1.0,0,812,3,30.5,3.3,0.8425,,"baseline,compare,qwen"
 Qwen3-30B-A3B-Instruct-2507,Qwen3-30B-A3B-Instruct-2507,nothink,General,General,Qwen3,official,3581,0.8414,0.8405,,0.9961,0.9989,13,0,529,30.5,3.3,0.8725,,"compare,v1,qwen"
+GPT-OSS-Swallow-20B-SFT-v0.1-effort-high,GPT-OSS-Swallow-20B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8405,0.8311,,0.9612,0.9989,2,244,33,20.9,3.6,0.86,,"effort,swallow"
 llm-jp-4.1-32b-a3b-thinking-effort-high,llm-jp-4.1-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8403,0.8316,,0.9874,0.9874,36,1186,3,32.1,3.8,0.88,,"effort,llmjp"
 llm-jp-4.1-33b-thinking-effort-low,llm-jp-4.1-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8392,0.833,,0.9997,0.9997,0,65,6,33.2,33.2,0.8725,,"effort,llmjp"
+Qwen3-VL-30B-A3B-Instruct,Qwen3-VL-30B-A3B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.8386,0.8338,0.8447,0.9846,0.9936,43,0,488,31.1,3.0,0.87,0.8775,vlm
+InternVL3_5-38B,InternVL3_5-38B,think,General,General,InternVL3.5,official,3581,0.8378,0.8436,0.8347,0.9978,0.9992,6,645,202,38.4,38.4,0.8625,0.8675,vlm
+GPT-OSS-Swallow-20B-SFT-v0.1-effort-low,GPT-OSS-Swallow-20B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8369,0.8322,,0.9617,0.9992,0,240,37,20.9,3.6,0.86,,"effort,swallow"
 llm-jp-4.1-32b-a3b-thinking,llm-jp-4.1-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.835,0.828,,0.9955,0.9955,0,328,5,32.1,3.8,0.8825,,llmjp
+InternVL3-78B,InternVL3-78B,nothink,General,General,InternVL3,greedy,3581,0.8333,0.8297,0.8403,0.9994,0.9994,1,0,315,78.4,78.4,0.8425,0.855,vlm
+Qwen3-VL-8B-Thinking,Qwen3-VL-8B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.8244,0.8207,0.8274,0.9997,0.9997,1,1637,384,8.8,8.8,0.845,0.845,vlm
 gpt-oss-20b,gpt-oss-20b,think,General,General,gpt-oss,official,3581,0.8216,0.8176,,0.95,0.9958,0,473,64,20.9,3.6,0.835,,"compare,v1,gptoss"
 llm-jp-4-32b-a3b-thinking-effort-high,llm-jp-4-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.816,0.8112,,0.9601,0.9763,76,977,157,32,3,0.8275,,"effort,llmjp"
 Qwen3-Swallow-8B-RL-v0.2,Qwen3-Swallow-8B-RL-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.8149,0.8112,,0.9922,0.9969,2,564,127,8.2,8.2,0.83,,"baseline,swallow"
@@ -50,6 +81,7 @@ llm-jp-4-32b-a3b-thinking,llm-jp-4-32b-a3b-thinking,think,Japanese,Japanese,llm-
 llm-jp-4.1-8b-thinking-effort-high,llm-jp-4.1-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8115,0.8079,,0.9721,0.9721,89,1128,12,8.6,8.6,0.83,,"effort,llmjp"
 GLM-4.7-Flash,GLM-4.7-Flash,think,General,General,GLM,official,3581,0.8087,0.7964,,0.9916,0.9958,1,2024,372,31.2,3.0,0.83,,core
 Qwen3-32B-nothink,Qwen3-32B (no think),nothink,General,General,Qwen3,official,3581,0.8065,0.7967,,0.9866,0.9872,1,0,385,32.8,32.8,0.835,,"baseline_nothink,qwen"
+InternVL3_5-30B-A3B,InternVL3_5-30B-A3B,think,General,General,InternVL3.5,official,3581,0.8034,0.8073,0.816,0.9587,0.9587,150,649,3,30.8,3.3,0.8225,0.8375,vlm
 Medical-Qwen3-Swallow-32B,Medical-Qwen3-Swallow-32B,think,Medical,Medical (NEDO),Qwen3,official,3581,0.8006,0.7998,,0.9793,0.9799,59,0,262,32.8,32.8,0.8675,,nedo
 llm-jp-4.1-8b-thinking,llm-jp-4.1-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7995,0.795,,0.993,0.993,2,289,28,8.6,8.6,0.82,,llmjp
 llm-jp-4-33b-thinking-effort-low,llm-jp-4-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7975,0.7948,,0.9961,0.9964,1,276,190,33.2,33.2,0.8375,,"effort,llmjp"
@@ -57,6 +89,7 @@ medgemma-27b-it,medgemma-27b-it,think,Medical,Medical (MedGemma),Gemma 3,greedy,
 llm-jp-4.1-32b-a3b-thinking-effort-low,llm-jp-4.1-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.792,0.7858,,0.9966,0.9966,1,69,3,32.1,3.8,0.8375,,"effort,llmjp"
 Medical-Qwen3-Swallow-8B,Medical-Qwen3-Swallow-8B,think,Medical,Medical (NEDO),Qwen3,official,3581,0.7886,0.7822,,0.9291,0.9662,2,268,62,8.2,8.2,0.805,,nedo
 Qwen3-8B,Qwen3-8B (think),think,General,General,Qwen3,official,3581,0.7869,0.7827,,0.9997,0.9997,1,1048,179,8.2,8.2,0.8125,,"baseline,qwen"
+InternVL3-38B,InternVL3-38B,nothink,General,General,InternVL3,greedy,3581,0.7864,0.778,0.788,0.9989,0.9989,1,0,319,38.4,38.4,0.8125,0.82,vlm
 llm-jp-4-8b-thinking,llm-jp-4-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7836,0.7844,,0.9986,0.9992,2,306,49,8,8,0.805,,"v1,llmjp"
 llm-jp-4-8b-thinking-effort-high,llm-jp-4-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7827,0.7791,,0.9668,0.967,115,1118,77,8,8,0.7975,,"effort,llmjp"
 Llama-3.3-70B-Instruct,Llama-3.3-70B-Instruct,nothink,General,General,Llama,official,3581,0.7822,0.7797,,0.9983,0.9992,4,0,159,70.6,70.6,0.805,,"v1,llama"
@@ -65,20 +98,40 @@ Qwen3-30B-A3B-nothink,Qwen3-30B-A3B (no think),nothink,General,General,Qwen3,off
 SIP-jmed-llm-3-8x13b-OP-32k-R0.1,SIP-jmed-llm-3-8x13b-OP-32k-R0.1,nothink,Medical,Medical (SIP),SIP-jmed-3,greedy,3581,0.7788,0.7643,,0.5004,0.983,0,549,7,73.2,22,0.8225,,"core,sip"
 Qwen3-4B-Thinking-2507,Qwen3-4B-Thinking-2507,think,General,General,Qwen3,official,3581,0.7758,0.7749,,0.9997,0.9997,1,2289,382,4.0,4.0,0.7625,,"v1,qwen"
 gemma-4-E4B-it,gemma-4-E4B-it,think,General,General,Gemma 4,official,3581,0.7688,0.7668,0.7727,0.9779,0.9894,0,891,420,8.0,4.5,0.7925,0.795,"core,gemma"
+Qwen3-VL-4B-Thinking,Qwen3-VL-4B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.7651,0.7638,0.7685,1.0,1.0,0,2509,284,4.4,4.4,0.7675,0.77,vlm
 llm-jp-4-32b-a3b-thinking-effort-low,llm-jp-4-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7632,0.7601,,0.8827,0.9983,1,61,3,32,3,0.815,,"effort,llmjp"
 llm-jp-4.1-8b-thinking-effort-low,llm-jp-4.1-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7615,0.7607,,0.9997,0.9997,0,68,15,8.6,8.6,0.8075,,"effort,llmjp"
 SIP-jmed-llm-2-8x13b-OP-instruct,SIP-jmed-llm-2-8x13b-OP-instruct,nothink,Medical,Medical (SIP),SIP-jmed-2,greedy,3581,0.745,0.7459,,0.7855,0.9832,0,0,3,73.2,22,0.765,,"v1,sip"
 gemma-3-27b-it,gemma-3-27b-it,nothink,General,General,Gemma 3,greedy,3581,0.7442,0.7367,,0.998,0.998,2,0,285,27.4,27.4,0.7875,,t0cmp
 gemma-3-27b-it,gemma-3-27b-it,nothink,General,General,Gemma 3,official,3581,0.7428,0.74,0.7484,0.9983,0.9983,0,0,287,27.4,27.4,0.79,0.79,"baseline,gemma"
 SIP-jmed-llm-3-8x13b-AC-32k-instruct,SIP-jmed-llm-3-8x13b-AC-32k-instruct,nothink,Medical,Medical (SIP),SIP-jmed-3,greedy,3581,0.7425,0.7397,,0.6297,0.9972,0,0,3,73.2,22,0.7825,,"core,sip"
+InternVL3_5-14B,InternVL3_5-14B,think,General,General,InternVL3.5,official,3581,0.7411,0.747,0.7344,0.9746,0.9746,285,749,3,15.1,15.1,0.775,0.76,vlm
 gpt-oss-20b-effort-low,gpt-oss-20b,think,General,General,gpt-oss,official,3581,0.7353,0.7308,,0.9693,0.9944,0,69,81,20.9,3.6,0.75,,"effort,gptoss"
 llm-jp-4-8b-thinking-effort-low,llm-jp-4-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7288,0.7233,,0.9975,0.9975,0,64,53,8,8,0.7675,,"effort,llmjp"
+Qwen3-VL-8B-Instruct,Qwen3-VL-8B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.7182,0.718,0.7118,0.9902,0.9944,34,0,508,8.8,8.8,0.74,0.7175,vlm
+InternVL3-14B,InternVL3-14B,nothink,General,General,InternVL3,greedy,3581,0.7096,0.7062,0.7099,0.9953,0.9953,11,0,212,15.1,15.1,0.755,0.7575,vlm
 SIP-jmed-llm-3-13b-OP-32k-R0.1,SIP-jmed-llm-3-13b-OP-32k-R0.1,nothink,Medical,Medical (SIP),SIP-jmed-3,greedy,3581,0.7001,0.6976,,0.3806,0.9944,1,550,5,13.7,13.7,0.755,,"v1,sip"
 Qwen3-4B-Instruct-2507,Qwen3-4B-Instruct-2507,nothink,General,General,Qwen3,official,3581,0.6878,0.6836,,0.9944,0.9969,17,0,678,4.0,4.0,0.72,,"v1,qwen"
 gemma-3-12b-it,gemma-3-12b-it,nothink,General,General,Gemma 3,official,3581,0.6769,0.6719,0.6744,0.9994,0.9997,0,0,274,12.2,12.2,0.725,0.7275,"baseline,gemma"
+InternVL3_5-8B,InternVL3_5-8B,think,General,General,InternVL3.5,official,3581,0.6663,0.6627,0.6646,0.8431,0.8433,559,1659,5,8.5,8.5,0.74,0.74,vlm
 Qwen3-8B-nothink,Qwen3-8B (no think),nothink,General,General,Qwen3,official,3581,0.6657,0.6649,,0.9897,0.9913,5,0,443,8.2,8.2,0.7075,,"baseline_nothink,qwen"
+InternVL3_5-GPT-OSS-20B-A4B-Preview,InternVL3_5-GPT-OSS-20B-A4B-Preview,think,General,General,InternVL3.5,official,3581,0.6518,0.6456,0.6448,0.9419,0.9439,189,691,208,21.2,4.2,0.6975,0.6625,vlm
 llm-jp-4-8b-instruct,llm-jp-4-8b-instruct,nothink,Japanese,Japanese,llm-jp-4,greedy,3581,0.6509,0.6521,,0.9916,0.9961,0,0,3,8,8,0.695,,"v1,llmjp"
+Qwen3-VL-4B-Instruct,Qwen3-VL-4B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.6373,0.6356,0.6375,0.9617,0.9768,121,0,470,4.4,4.4,0.655,0.64,vlm
 gemma-4-E2B-it,gemma-4-E2B-it,think,General,General,Gemma 4,official,3581,0.6345,0.6454,0.6386,0.9651,0.9916,1,855,225,5.1,2.3,0.685,0.6975,"core,gemma"
+Qwen3.5-2B,Qwen3.5-2B,think,General,General,Qwen3.5,official,3581,0.6286,0.6314,0.5934,0.9911,0.995,1,5500,326,2,2,0.635,0.62,vlm
 llm-jp-3.1-8x13b-instruct4,llm-jp-3.1-8x13b-instruct4,nothink,Japanese,Japanese,SIP-jmed-3,greedy,3581,0.5945,0.5923,,0.3605,0.9966,2,0,1,73.2,22,0.63,,llmjp
+InternVL3-8B,InternVL3-8B,nothink,General,General,InternVL3,greedy,3581,0.57,0.5646,0.5702,0.9852,0.9858,49,0,286,7.9,7.9,0.575,0.6,vlm
+Qwen3-VL-2B-Thinking,Qwen3-VL-2B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.5588,0.5512,0.5479,0.9972,0.9972,4,4267,405,2.1,2.1,0.575,0.565,vlm
+InternVL3-9B,InternVL3-9B,nothink,General,General,InternVL3,greedy,3581,0.5448,0.5451,0.5532,0.9975,0.998,5,0,3,9.1,9.1,0.59,0.6075,vlm
+InternVL3_5-4B,InternVL3_5-4B,think,General,General,InternVL3.5,official,3581,0.5387,0.5281,0.5423,0.7261,0.7261,977,2355,201,4.7,4.7,0.5675,0.5725,vlm
+medgemma-1.5-4b-it,medgemma-1.5-4b-it,think,Medical,Medical (MedGemma),Gemma 3,greedy,3581,0.5314,0.5328,0.5518,0.7495,0.8749,392,983,13,4.3,4.3,0.575,0.6,vlm
 llm-jp-3.1-13b-instruct4,llm-jp-3.1-13b-instruct4,nothink,Japanese,Japanese,SIP-jmed-3,greedy,3581,0.4951,0.4982,,0.9732,0.9802,5,0,281,13.7,13.7,0.53,,"v1,llmjp"
+medgemma-4b-it,medgemma-4b-it,think,Medical,Medical (MedGemma),Gemma 3,greedy,3581,0.4865,0.4915,0.4923,0.9846,0.9849,52,0,207,4.3,4.3,0.56,0.555,vlm
 gemma-3-4b-it,gemma-3-4b-it,nothink,General,General,Gemma 3,official,3581,0.4298,0.4278,0.4261,0.9961,0.9961,1,0,229,4.3,4.3,0.5,0.4825,"baseline,gemma"
+Qwen3-VL-2B-Instruct,Qwen3-VL-2B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.3862,0.3837,0.382,0.876,0.9003,418,0,553,2.1,2.1,0.4225,0.44,vlm
+Qwen3.5-0.8B,Qwen3.5-0.8B,think,General,General,Qwen3.5,official,3581,0.3633,0.3619,0.3541,0.9285,0.9662,11,5717,412,0.8,0.8,0.39,0.3975,vlm
+InternVL3-2B,InternVL3-2B,nothink,General,General,InternVL3,greedy,3581,0.3566,0.3633,0.3438,0.6618,0.9243,26,0,5,2.1,2.1,0.43,0.415,vlm
+InternVL3_5-2B,InternVL3_5-2B,think,General,General,InternVL3.5,official,3581,0.3217,0.3225,0.3323,0.5836,0.5848,1459,6276,3,2.3,2.3,0.3375,0.345,vlm
+InternVL3-1B,InternVL3-1B,nothink,General,General,InternVL3,greedy,3581,0.2337,0.2376,0.2343,0.9975,1.0,0,0,3,0.9,0.9,0.2525,0.2475,vlm
+InternVL3_5-1B,InternVL3_5-1B,think,General,General,InternVL3.5,official,3581,0.2178,0.2164,0.2153,0.6289,0.6297,1369,2603,3,1.1,1.1,0.2725,0.2925,vlm

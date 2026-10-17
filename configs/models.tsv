@@ -29,6 +29,7 @@ GLM-4.7-Flash	zai-org/GLM-4.7-Flash	glm47	think	4	auto	-	0	core	General	General	
 GLM-4.7	zai-org/GLM-4.7	glm47_full	think	8	auto	-	0	-	General	General	GLM	355	32
 DeepSeek-V4-Flash-0731	deepseek-ai/DeepSeek-V4-Flash-0731	deepseek_v4	think	8	auto	-	0	core,deepseek	General	General	DeepSeek	284	13
 DeepSeek-V4.1-Flash	deepseek-ai/DeepSeek-V4.1-Flash	deepseek_v41	think	8	auto	-	1	core,deepseek	General	General	DeepSeek	552	16
+DeepSeek-V4.1-Flash-1017	deepseek-ai/DeepSeek-V4.1-Flash-1017	deepseek_v41_1017	think	8	auto	-	1	core,deepseek	General	General	DeepSeek	552	16
 DeepSeek-V3.2	deepseek-ai/DeepSeek-V3.2	deepseek_v32	think	8	auto	-	0	core,deepseek	General	General	DeepSeek	671	37
 gpt-oss-120b	openai/gpt-oss-120b	gptoss_openai	think	8	auto	-	0	baseline,compare,gptoss	General	General	gpt-oss	116.8	5.1
 gpt-oss-120b-effort-low	openai/gpt-oss-120b	gptoss_openai	think	8	auto	{"reasoning_effort":"low"}	0	effort,gptoss	General	General	gpt-oss	116.8	5.1
@@ -38,8 +39,8 @@ gpt-oss-20b	openai/gpt-oss-20b	gptoss_openai	think	8	auto	-	0	compare,v1,gptoss	
 gpt-oss-20b-effort-low	openai/gpt-oss-20b	gptoss_openai	think	8	auto	{"reasoning_effort":"low"}	0	effort,gptoss	General	General	gpt-oss	20.9	3.6
 gpt-oss-20b-effort-high	openai/gpt-oss-20b	gptoss_openai	think	8	auto	{"reasoning_effort":"high"}	0	effort,gptoss	General	General	gpt-oss	20.9	3.6
 Llama-3.3-70B-Instruct	meta-llama/Llama-3.3-70B-Instruct	llama_gc	nothink	8	auto	-	0	v1,llama	General	General	Llama	70.6	70.6
-Llama-4-Scout-17B-16E-Instruct	meta-llama/Llama-4-Scout-17B-16E-Instruct	llama_gc	nothink	8	auto	-	0	v1,llama	General	General	Llama	109	17
-Llama-4-Maverick-17B-128E-Instruct	meta-llama/Llama-4-Maverick-17B-128E-Instruct	llama_gc	nothink	8	auto	-	0	v1,llama	General	General	Llama	402	17
+Llama-4-Scout-17B-16E-Instruct	meta-llama/Llama-4-Scout-17B-16E-Instruct	llama_gc	nothink	8	auto	-	1	v1,llama	General	General	Llama	109	17
+Llama-4-Maverick-17B-128E-Instruct	meta-llama/Llama-4-Maverick-17B-128E-Instruct	llama_gc	nothink	8	auto	-	1	v1,llama	General	General	Llama	402	17
 Qwen3-8B	Qwen/Qwen3-8B	qwen3_hybrid	think	8	auto	-	0	baseline,qwen	General	General	Qwen3	8.2	8.2
 Qwen3-30B-A3B	Qwen/Qwen3-30B-A3B	qwen3_hybrid	think	8	auto	-	0	baseline,compare,qwen	General	General	Qwen3	30.5	3.3
 Qwen3-32B	Qwen/Qwen3-32B	qwen3_hybrid	think	8	auto	-	0	baseline,compare,qwen	General	General	Qwen3	32.8	32.8
@@ -49,7 +50,7 @@ Qwen3-32B-nothink	Qwen/Qwen3-32B	qwen3_hybrid	nothink	8	auto	-	0	baseline_nothin
 gemma-3-4b-it	google/gemma-3-4b-it	gemma3	nothink	8	auto	-	1	baseline,gemma	General	General	Gemma 3	4.3	4.3
 gemma-3-12b-it	google/gemma-3-12b-it	gemma3	nothink	8	auto	-	1	baseline,gemma	General	General	Gemma 3	12.2	12.2
 gemma-3-27b-it	google/gemma-3-27b-it	gemma3	nothink	8	auto	-	1	baseline,gemma	General	General	Gemma 3	27.4	27.4
-gemma-3-27b-it	google/gemma-3-27b-it	gemma3	nothink	8	greedy	-	1	t0cmp	General	General	Gemma 3	27.4	27.4
+gemma-3-27b-it	google/gemma-3-27b-it	gemma3	nothink	8	greedy	-	0	t0cmp	General	General	Gemma 3	27.4	27.4
 Qwen3-Swallow-8B-RL-v0.2	tokyotech-llm/Qwen3-Swallow-8B-RL-v0.2	medswallow_qwen3	think	8	auto	-	0	baseline,swallow	Japanese	Japanese	Qwen3	8.2	8.2
 Qwen3-Swallow-30B-A3B-RL-v0.2	tokyotech-llm/Qwen3-Swallow-30B-A3B-RL-v0.2	medswallow_qwen3	think	8	auto	-	0	baseline,swallow	Japanese	Japanese	Qwen3	30.5	3.3
 Qwen3-Swallow-32B-RL-v0.2	tokyotech-llm/Qwen3-Swallow-32B-RL-v0.2	medswallow_qwen3	think	8	auto	-	0	baseline,swallow	Japanese	Japanese	Qwen3	32.8	32.8
@@ -57,9 +58,17 @@ Qwen3-Swallow-8B-SFT-v0.2	tokyotech-llm/Qwen3-Swallow-8B-SFT-v0.2	medswallow_qwe
 Qwen3-Swallow-30B-A3B-SFT-v0.2	tokyotech-llm/Qwen3-Swallow-30B-A3B-SFT-v0.2	medswallow_qwen3	think	8	auto	-	0	v1,swallow	Japanese	Japanese	Qwen3	30.5	3.3
 Qwen3-Swallow-32B-SFT-v0.2	tokyotech-llm/Qwen3-Swallow-32B-SFT-v0.2	medswallow_qwen3	think	8	auto	-	0	v1,swallow	Japanese	Japanese	Qwen3	32.8	32.8
 GPT-OSS-Swallow-120B-RL-v0.1	tokyotech-llm/GPT-OSS-Swallow-120B-RL-v0.1	medswallow_gptoss	think	8	auto	-	0	baseline,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
+GPT-OSS-Swallow-120B-RL-v0.1-effort-low	tokyotech-llm/GPT-OSS-Swallow-120B-RL-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
+GPT-OSS-Swallow-120B-RL-v0.1-effort-high	tokyotech-llm/GPT-OSS-Swallow-120B-RL-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
 GPT-OSS-Swallow-120B-SFT-v0.1	tokyotech-llm/GPT-OSS-Swallow-120B-SFT-v0.1	medswallow_gptoss	think	8	auto	-	0	v1,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
+GPT-OSS-Swallow-120B-SFT-v0.1-effort-low	tokyotech-llm/GPT-OSS-Swallow-120B-SFT-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
+GPT-OSS-Swallow-120B-SFT-v0.1-effort-high	tokyotech-llm/GPT-OSS-Swallow-120B-SFT-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort,swallow	Japanese	Japanese	gpt-oss	116.8	5.1
 GPT-OSS-Swallow-20B-RL-v0.1	tokyotech-llm/GPT-OSS-Swallow-20B-RL-v0.1	medswallow_gptoss	think	8	auto	-	0	v1,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
+GPT-OSS-Swallow-20B-RL-v0.1-effort-low	tokyotech-llm/GPT-OSS-Swallow-20B-RL-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
+GPT-OSS-Swallow-20B-RL-v0.1-effort-high	tokyotech-llm/GPT-OSS-Swallow-20B-RL-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
 GPT-OSS-Swallow-20B-SFT-v0.1	tokyotech-llm/GPT-OSS-Swallow-20B-SFT-v0.1	medswallow_gptoss	think	8	auto	-	0	v1,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
+GPT-OSS-Swallow-20B-SFT-v0.1-effort-low	tokyotech-llm/GPT-OSS-Swallow-20B-SFT-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
+GPT-OSS-Swallow-20B-SFT-v0.1-effort-high	tokyotech-llm/GPT-OSS-Swallow-20B-SFT-v0.1	medswallow_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort,swallow	Japanese	Japanese	gpt-oss	20.9	3.6
 llm-jp-4-33b-thinking	llm-jp/llm-jp-4-33b-thinking	llmjp4	think	8	auto	-	0	core,llmjp	Japanese	Japanese	llm-jp-4	33.2	33.2
 llm-jp-4-33b-thinking-effort-low	llm-jp/llm-jp-4-33b-thinking	llmjp4	think	8	auto	{"reasoning_effort":"low"}	0	effort,llmjp	Japanese	Japanese	llm-jp-4	33.2	33.2
 llm-jp-4-33b-thinking-effort-high	llm-jp/llm-jp-4-33b-thinking	llmjp4	think	8	auto	{"reasoning_effort":"high"}	0	effort,llmjp	Japanese	Japanese	llm-jp-4	33.2	33.2
@@ -85,8 +94,12 @@ Medical-Qwen3-Swallow-8B	tokyotech-llm/Medical-Qwen3-Swallow-8B	medswallow_qwen3
 Medical-Qwen3-Swallow-30B-A3B	tokyotech-llm/Medical-Qwen3-Swallow-30B-A3B	medswallow_qwen3	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	Qwen3	30.5	3.3
 Medical-Qwen3-Swallow-32B	tokyotech-llm/Medical-Qwen3-Swallow-32B	medswallow_qwen3	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	Qwen3	32.8	32.8
 Medical-GPT-OSS-Swallow-120B	tokyotech-llm/Medical-GPT-OSS-Swallow-120B	medswallow_gptoss	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
+Medical-GPT-OSS-Swallow-120B-effort-low	tokyotech-llm/Medical-GPT-OSS-Swallow-120B	medswallow_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
+Medical-GPT-OSS-Swallow-120B-effort-high	tokyotech-llm/Medical-GPT-OSS-Swallow-120B	medswallow_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
 Weblab-MedLLM-Qwen3-235B-Thinking	weblab-LLM-M/Weblab-MedLLM-Qwen3-235B-Thinking	weblab_qwen3_thinking	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	Qwen3	235.1	22
 Weblab-MedLLM-gpt-oss-120b	weblab-LLM-M/Weblab-MedLLM-gpt-oss-120b	weblab_gptoss	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
+Weblab-MedLLM-gpt-oss-120b-effort-low	weblab-LLM-M/Weblab-MedLLM-gpt-oss-120b	weblab_gptoss	think	8	auto	{"reasoning_effort":"low"}	0	effort	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
+Weblab-MedLLM-gpt-oss-120b-effort-high	weblab-LLM-M/Weblab-MedLLM-gpt-oss-120b	weblab_gptoss	think	8	auto	{"reasoning_effort":"high"}	0	effort	Medical	Medical (NEDO)	gpt-oss	116.8	5.1
 Weblab-MedLLM-GLM-4.7	weblab-LLM-M/Weblab-MedLLM-GLM-4.7	weblab_glm47	think	8	auto	-	0	nedo	Medical	Medical (NEDO)	GLM	355	32
 medgemma-27b-it	google/medgemma-27b-it	medgemma	think	8	auto	-	1	core,gemma	Medical	Medical (MedGemma)	Gemma 3	28.8	28.8
 SIP-jmed-llm-3-8x13b-OP-32k-R0.1	SIP-med-LLM/SIP-jmed-llm-3-8x13b-OP-32k-R0.1	sipjmed3	nothink	8	auto	-	0	core,sip	Medical	Medical (SIP)	SIP-jmed-3	73.2	22
@@ -95,3 +108,44 @@ sip-jmed-llm-4-33b-dev-1005	-	llmjp4	think	8	greedy	-	0	sip	Medical	Medical (SIP
 SIP-jmed-llm-3-8x13b-AC-32k-instruct	SIP-med-LLM/SIP-jmed-llm-3-8x13b-AC-32k-instruct	sipjmed3	nothink	8	auto	-	0	core,sip	Medical	Medical (SIP)	SIP-jmed-3	73.2	22
 SIP-jmed-llm-3-13b-OP-32k-R0.1	SIP-med-LLM/SIP-jmed-llm-3-13b-OP-32k-R0.1	sipjmed3	nothink	8	auto	-	0	v1,sip	Medical	Medical (SIP)	SIP-jmed-3	13.7	13.7
 SIP-jmed-llm-2-8x13b-OP-instruct	SIP-med-LLM/SIP-jmed-llm-2-8x13b-OP-instruct	sipjmed2	nothink	8	auto	-	0	v1,sip	Medical	Medical (SIP)	SIP-jmed-2	73.2	22
+# ── VLMs evaluated on text (original / no_image) and with images ──
+Qwen3.5-0.8B	Qwen/Qwen3.5-0.8B	qwen35	think	1	auto	-	1	vlm	General	General	Qwen3.5	0.8	0.8
+Qwen3.5-2B	Qwen/Qwen3.5-2B	qwen35	think	1	auto	-	1	vlm	General	General	Qwen3.5	2	2
+Qwen3.5-4B	Qwen/Qwen3.5-4B	qwen35	think	1	auto	-	1	vlm	General	General	Qwen3.5	4	4
+Qwen3.5-9B	Qwen/Qwen3.5-9B	qwen35	think	1	auto	-	1	vlm	General	General	Qwen3.5	9	9
+Qwen3.5-27B	Qwen/Qwen3.5-27B	qwen35	think	8	auto	-	1	vlm	General	General	Qwen3.5	27	27
+Qwen3.5-35B-A3B	Qwen/Qwen3.5-35B-A3B	qwen35	think	8	auto	-	1	vlm	General	General	Qwen3.5	35	3
+Qwen3.5-122B-A10B	Qwen/Qwen3.5-122B-A10B	qwen35	think	8	auto	-	1	vlm	General	General	Qwen3.5	122	10
+Qwen3.5-397B-A17B	Qwen/Qwen3.5-397B-A17B	qwen35_397b	think	8	auto	-	1	vlm	General	General	Qwen3.5	397	17
+Qwen3.6-27B	Qwen/Qwen3.6-27B	qwen36	think	8	auto	-	1	vlm	General	General	Qwen3.6	27	27
+Qwen3.6-35B-A3B	Qwen/Qwen3.6-35B-A3B	qwen36	think	8	auto	-	1	vlm	General	General	Qwen3.6	35	3
+Qwen3-VL-2B-Instruct	Qwen/Qwen3-VL-2B-Instruct	qwen3vl_instruct	nothink	1	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	2.1	2.1
+Qwen3-VL-2B-Thinking	Qwen/Qwen3-VL-2B-Thinking	qwen3vl_thinking	think	1	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	2.1	2.1
+Qwen3-VL-4B-Instruct	Qwen/Qwen3-VL-4B-Instruct	qwen3vl_instruct	nothink	1	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	4.4	4.4
+Qwen3-VL-4B-Thinking	Qwen/Qwen3-VL-4B-Thinking	qwen3vl_thinking	think	1	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	4.4	4.4
+Qwen3-VL-8B-Instruct	Qwen/Qwen3-VL-8B-Instruct	qwen3vl_instruct	nothink	1	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	8.8	8.8
+Qwen3-VL-8B-Thinking	Qwen/Qwen3-VL-8B-Thinking	qwen3vl_thinking	think	1	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	8.8	8.8
+Qwen3-VL-30B-A3B-Instruct	Qwen/Qwen3-VL-30B-A3B-Instruct	qwen3vl_instruct	nothink	8	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	31.1	3.0
+Qwen3-VL-30B-A3B-Thinking	Qwen/Qwen3-VL-30B-A3B-Thinking	qwen3vl_thinking	think	8	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	31.1	3.0
+Qwen3-VL-32B-Instruct	Qwen/Qwen3-VL-32B-Instruct	qwen3vl_instruct	nothink	8	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	33.4	33.4
+Qwen3-VL-32B-Thinking	Qwen/Qwen3-VL-32B-Thinking	qwen3vl_thinking	think	8	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	33.4	33.4
+Qwen3-VL-235B-A22B-Instruct	Qwen/Qwen3-VL-235B-A22B-Instruct	qwen3vl_instruct	nothink	8	auto	-	1	vlm	General	General	Qwen3-VL-Instruct	236	22
+Qwen3-VL-235B-A22B-Thinking	Qwen/Qwen3-VL-235B-A22B-Thinking	qwen3vl_thinking	think	8	auto	-	1	vlm	General	General	Qwen3-VL-Thinking	236	22
+InternVL3-1B	OpenGVLab/InternVL3-1B	internvl3	nothink	1	auto	-	1	vlm	General	General	InternVL3	0.9	0.9
+InternVL3-2B	OpenGVLab/InternVL3-2B	internvl3	nothink	1	auto	-	1	vlm	General	General	InternVL3	2.1	2.1
+InternVL3-8B	OpenGVLab/InternVL3-8B	internvl3	nothink	1	auto	-	1	vlm	General	General	InternVL3	7.9	7.9
+InternVL3-9B	OpenGVLab/InternVL3-9B	internvl3	nothink	1	auto	-	1	vlm	General	General	InternVL3	9.1	9.1
+InternVL3-14B	OpenGVLab/InternVL3-14B	internvl3	nothink	8	auto	-	1	vlm	General	General	InternVL3	15.1	15.1
+InternVL3-38B	OpenGVLab/InternVL3-38B	internvl3	nothink	8	auto	-	1	vlm	General	General	InternVL3	38.4	38.4
+InternVL3-78B	OpenGVLab/InternVL3-78B	internvl3	nothink	8	auto	-	1	vlm	General	General	InternVL3	78.4	78.4
+InternVL3_5-1B	OpenGVLab/InternVL3_5-1B	internvl35	think	1	auto	-	1	vlm	General	General	InternVL3.5	1.1	1.1
+InternVL3_5-2B	OpenGVLab/InternVL3_5-2B	internvl35	think	1	auto	-	1	vlm	General	General	InternVL3.5	2.3	2.3
+InternVL3_5-4B	OpenGVLab/InternVL3_5-4B	internvl35	think	1	auto	-	1	vlm	General	General	InternVL3.5	4.7	4.7
+InternVL3_5-8B	OpenGVLab/InternVL3_5-8B	internvl35	think	1	auto	-	1	vlm	General	General	InternVL3.5	8.5	8.5
+InternVL3_5-14B	OpenGVLab/InternVL3_5-14B	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	15.1	15.1
+InternVL3_5-38B	OpenGVLab/InternVL3_5-38B	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	38.4	38.4
+InternVL3_5-30B-A3B	OpenGVLab/InternVL3_5-30B-A3B	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	30.8	3.3
+InternVL3_5-241B-A28B	OpenGVLab/InternVL3_5-241B-A28B	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	241	28
+InternVL3_5-GPT-OSS-20B-A4B-Preview	OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	21.2	4.2
+medgemma-4b-it	google/medgemma-4b-it	medgemma	think	1	auto	-	1	vlm	Medical	Medical (MedGemma)	Gemma 3	4.3	4.3
+medgemma-1.5-4b-it	google/medgemma-1.5-4b-it	medgemma	think	1	auto	-	1	vlm	Medical	Medical (MedGemma)	Gemma 3	4.3	4.3
