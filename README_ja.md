@@ -187,6 +187,14 @@ a. ...
 すべての統計値は [`results/`](results/) にあります（VLM の画像依存度別の成績は
 [`results/vision_by_dependency.md`](results/vision_by_dependency.md)）。
 
+**最終更新: 2026-10-17**
+
+| 日付 | 追加した内容 |
+|---|---|
+| 2026-10-17 | DeepSeek-V4.1-Flash-1017、VLM 40 本の文章と画像ありの評価（Qwen3.5、Qwen3.6、Qwen3-VL、InternVL3、InternVL3.5、MedGemma 4b / 1.5-4b）、Llama-4 の画像あり、gpt-oss 派生（GPT-OSS-Swallow、Medical-GPT-OSS-Swallow、Weblab-MedLLM-gpt-oss）の reasoning effort |
+| 2026-10-05 | llm-jp-4.1（8b / 32b-a3b / 33b、reasoning effort low / medium / high）、sip-jmed-llm-4-33b-dev-1005、SIP-jmed-llm-2 / -3-13b、VLM の画像依存度別の成績 |
+| 2026-10-04 | v2 の最初の結果（モデルごとの公式設定、ルールベースの採点） |
+
 - **All**: 3,581 問、**2026**: 2026 年の 400 問。
 - **With images**: VLM のみ。画像参照のある問題を画像付きで解かせた結果です（– は画像ありでは評価していない回。主に画像エンコーダの無いモデル）。
 - **sip-jmed-llm-4-33b-dev-1005**: SIP-jmed-llm-4 の開発中のチェックポイント（重みは非公開）。

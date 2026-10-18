@@ -193,6 +193,14 @@ Accuracy of the models evaluated so far (rule-based scoring, original question t
 more models are evaluated; full statistics are in [`results/`](results/) (VLMs by `image_dependency`:
 [`results/vision_by_dependency.md`](results/vision_by_dependency.md)).
 
+**Last updated: 2026-10-17**
+
+| Date | Added |
+|---|---|
+| 2026-10-17 | DeepSeek-V4.1-Flash-1017; 40 VLMs on text and with images (Qwen3.5, Qwen3.6, Qwen3-VL, InternVL3, InternVL3.5, MedGemma 4b / 1.5-4b); Llama-4 with images; reasoning effort for the gpt-oss derivatives (GPT-OSS-Swallow, Medical-GPT-OSS-Swallow, Weblab-MedLLM-gpt-oss) |
+| 2026-10-05 | llm-jp-4.1 (8b / 32b-a3b / 33b, reasoning effort low / medium / high); sip-jmed-llm-4-33b-dev-1005; SIP-jmed-llm-2 / -3-13b; VLM accuracy by image dependency |
+| 2026-10-04 | First v2 results (official settings per model, rule-based scoring) |
+
 - **All**: the 3,581 questions; **2026**: the 400 questions of the 2026 exam.
 - **With images**: VLMs only; the image-referencing questions are answered with their images (– = not evaluated with images, mostly models without an image encoder).
 - **sip-jmed-llm-4-33b-dev-1005**: a development checkpoint of SIP-jmed-llm-4 (weights not public).
