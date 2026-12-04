@@ -18,6 +18,7 @@ gemma-4-26B-A4B-it	google/gemma-4-26B-A4B-it	gemma4	think	8	auto	-	1	core,gemma	
 gemma-4-31B-it	google/gemma-4-31B-it	gemma4	think	8	auto	-	1	core,gemma	General	General	Gemma 4	31.3	31.3
 Qwen3.8-Flash-Next	Qwen/Qwen3.8-Flash-Next	qwen36	think	8	auto	-	1	core,qwen	General	General	Qwen3.8	180	6
 Qwen3.8-27B	Qwen/Qwen3.8-27B	qwen36	think	8	auto	-	1	core,qwen	General	General	Qwen3.8	27.8	27.8
+Qwen4-35B-A3B	Qwen/Qwen4-35B-A3B	qwen4	think	8	auto	-	1	core,qwen	General	General	Qwen4	35.0	3.0
 Qwen3-235B-A22B-Thinking-2507	Qwen/Qwen3-235B-A22B-Thinking-2507	qwen3_2507	think	8	auto	-	0	core,qwen,baseline	General	General	Qwen3	235.1	22
 Qwen3-235B-A22B-Thinking-2507	Qwen/Qwen3-235B-A22B-Thinking-2507	qwen3_2507	think	8	greedy	-	0	t0cmp	General	General	Qwen3	235.1	22
 Qwen3-235B-A22B-Instruct-2507	Qwen/Qwen3-235B-A22B-Instruct-2507	qwen3_2507	nothink	8	auto	-	0	v1,qwen	General	General	Qwen3	235.1	22
@@ -149,3 +150,5 @@ InternVL3_5-241B-A28B	OpenGVLab/InternVL3_5-241B-A28B	internvl35	think	8	auto	-	
 InternVL3_5-GPT-OSS-20B-A4B-Preview	OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview	internvl35	think	8	auto	-	1	vlm	General	General	InternVL3.5	21.2	4.2
 medgemma-4b-it	google/medgemma-4b-it	medgemma	think	1	auto	-	1	vlm	Medical	Medical (MedGemma)	Gemma 3	4.3	4.3
 medgemma-1.5-4b-it	google/medgemma-1.5-4b-it	medgemma	think	1	auto	-	1	vlm	Medical	Medical (MedGemma)	Gemma 3	4.3	4.3
+medgemma-2-E4B-it	google/medgemma-2-E4B-it	medgemma2	think	8	auto	-	1	core,gemma	Medical	Medical (MedGemma)	Gemma 4	8.0	4.5
+medgemma-2-26B-A4B-it	google/medgemma-2-26B-A4B-it	medgemma2	think	8	auto	-	1	core,gemma	Medical	Medical (MedGemma)	Gemma 4	25.2	3.8

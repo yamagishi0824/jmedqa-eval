@@ -9,6 +9,7 @@ GLM-4.7,GLM-4.7,think,General,General,GLM,official,3581,0.9402,0.938,,0.9992,0.9
 DeepSeek-V3.2,DeepSeek-V3.2,think,General,General,DeepSeek,official,3581,0.9374,0.9316,,0.9994,1.0,0,642,96,671,37,0.955,,"core,deepseek"
 Qwen3.5-122B-A10B,Qwen3.5-122B-A10B,think,General,General,Qwen3.5,official,3581,0.9374,0.9319,0.9486,1.0,1.0,0,2107,418,122,10,0.9475,0.9525,vlm
 gemma-4-26B-A4B-it,gemma-4-26B-A4B-it,think,General,General,Gemma 4,official,3581,0.9366,0.9333,0.9486,0.9997,0.9997,1,1470,383,25.8,3.8,0.95,0.95,"core,gemma"
+Qwen4-35B-A3B,Qwen4-35B-A3B,think,General,General,Qwen4,official,3581,0.9319,0.9249,0.9366,0.998,0.998,7,172,273,35.0,3.0,0.945,0.9475,"core,qwen"
 Qwen3.5-27B,Qwen3.5-27B,think,General,General,Qwen3.5,official,3581,0.9266,0.924,0.9372,0.9997,0.9997,0,2060,393,27,27,0.93,0.94,vlm
 Qwen3-235B-A22B-Thinking-2507,Qwen3-235B-A22B-Thinking-2507,think,General,General,Qwen3,official,3581,0.9243,0.9226,,1.0,1.0,0,913,314,235.1,22,0.93,,"core,qwen,baseline"
 Qwen3.8-27B,Qwen3.8-27B,think,General,General,Qwen3.8,official,3581,0.924,0.9207,0.9363,0.9992,0.9992,3,714,120,27.8,27.8,0.925,0.95,"core,qwen"
@@ -18,6 +19,7 @@ Qwen3-VL-235B-A22B-Thinking,Qwen3-VL-235B-A22B-Thinking,think,General,General,Qw
 Qwen3-235B-A22B-Thinking-2507,Qwen3-235B-A22B-Thinking-2507,think,General,General,Qwen3,greedy,3581,0.9221,0.9173,,1.0,1.0,0,884,313,235.1,22,0.93,,t0cmp
 Qwen3.5-35B-A3B,Qwen3.5-35B-A3B,think,General,General,Qwen3.5,official,3581,0.9221,0.9207,0.9333,0.9997,0.9997,0,2308,431,35,3,0.9375,0.95,vlm
 Qwen3.6-27B,Qwen3.6-27B,think,General,General,Qwen3.6,official,3581,0.9221,0.9173,0.9268,0.9997,0.9997,1,1760,325,27,27,0.9425,0.935,vlm
+medgemma-2-26B-A4B-it,medgemma-2-26B-A4B-it,think,Medical,Medical (MedGemma),Gemma 4,official,3581,0.9179,0.9154,0.9246,0.9989,0.9989,3,1077,338,25.2,3.8,0.925,0.9325,"core,gemma"
 Qwen3.6-35B-A3B,Qwen3.6-35B-A3B,think,General,General,Qwen3.6,official,3581,0.9176,0.914,0.9263,0.9994,0.9994,1,1761,266,35,3,0.9275,0.925,vlm
 GPT-OSS-Swallow-120B-RL-v0.1-effort-high,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9157,0.9059,,0.9986,0.9986,1,492,179,116.8,5.1,0.9325,,"effort,swallow"
 GPT-OSS-Swallow-120B-RL-v0.1,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9148,0.9067,,0.9983,0.9983,1,483,177,116.8,5.1,0.9525,,"baseline,swallow"
@@ -94,6 +96,7 @@ llm-jp-4-8b-thinking,llm-jp-4-8b-thinking,think,Japanese,Japanese,llm-jp-4,greed
 llm-jp-4-8b-thinking-effort-high,llm-jp-4-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7827,0.7791,,0.9668,0.967,115,1118,77,8,8,0.7975,,"effort,llmjp"
 Llama-3.3-70B-Instruct,Llama-3.3-70B-Instruct,nothink,General,General,Llama,official,3581,0.7822,0.7797,,0.9983,0.9992,4,0,159,70.6,70.6,0.805,,"v1,llama"
 Qwen3-Swallow-8B-SFT-v0.2,Qwen3-Swallow-8B-SFT-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.7819,0.7819,,0.9966,0.9978,1,256,67,8.2,8.2,0.795,,"v1,swallow"
+medgemma-2-E4B-it,medgemma-2-E4B-it,think,Medical,Medical (MedGemma),Gemma 4,official,3581,0.7808,0.7819,0.7928,0.9925,0.9933,4,1960,408,8.0,4.5,0.7825,0.7775,"core,gemma"
 Qwen3-30B-A3B-nothink,Qwen3-30B-A3B (no think),nothink,General,General,Qwen3,official,3581,0.7788,0.7749,,0.986,0.9888,5,0,374,30.5,3.3,0.7975,,"baseline_nothink,compare,qwen"
 SIP-jmed-llm-3-8x13b-OP-32k-R0.1,SIP-jmed-llm-3-8x13b-OP-32k-R0.1,nothink,Medical,Medical (SIP),SIP-jmed-3,greedy,3581,0.7788,0.7643,,0.5004,0.983,0,549,7,73.2,22,0.8225,,"core,sip"
 Qwen3-4B-Thinking-2507,Qwen3-4B-Thinking-2507,think,General,General,Qwen3,official,3581,0.7758,0.7749,,0.9997,0.9997,1,2289,382,4.0,4.0,0.7625,,"v1,qwen"

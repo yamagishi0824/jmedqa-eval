@@ -53,7 +53,10 @@ Hardware notes:
 - DeepSeek V3.2 / V4 compile DeepGEMM kernels at run time and need `nvcc` ≥ 12.9 (`CUDA_HOME`).
 - FP4 / MXFP4 checkpoints (DeepSeek-V4, `openai/gpt-oss-*`) use kernels that need a driver supporting
   CUDA ≥ 12.9 on Hopper GPUs (or the CUDA forward-compatibility package).
-- Gated repositories (e.g. `meta-llama/*`) need `huggingface-cli login` or `HF_TOKEN`.
+- Qwen4 (`Qwen/Qwen4-35B-A3B`) is not supported by the released vLLM wheels (≤ 0.34) yet; it was run with vLLM's
+  dedicated image `vllm/vllm-openai:qwen4` (CUDA 13.2; on CUDA 12.x drivers, use the forward-compatibility
+  libraries in the image, `/usr/local/cuda/compat`).
+- Gated repositories (e.g. `meta-llama/*`, `google/medgemma-*`) need `huggingface-cli login` or `HF_TOKEN`.
 
 ## Configuration
 
@@ -193,10 +196,11 @@ Accuracy of the models evaluated so far (rule-based scoring, original question t
 more models are evaluated; full statistics are in [`results/`](results/) (VLMs by `image_dependency`:
 [`results/vision_by_dependency.md`](results/vision_by_dependency.md)).
 
-**Last updated: 2026-10-17**
+**Last updated: 2026-12-04**
 
 | Date | Added |
 |---|---|
+| 2026-12-04 | Qwen4-35B-A3B; MedGemma 2 (E4B / 26B-A4B); all on text and with images |
 | 2026-10-17 | DeepSeek-V4.1-Flash-1017; 40 VLMs on text and with images (Qwen3.5, Qwen3.6, Qwen3-VL, InternVL3, InternVL3.5, MedGemma 4b / 1.5-4b); Llama-4 with images; reasoning effort for the gpt-oss derivatives (GPT-OSS-Swallow, Medical-GPT-OSS-Swallow, Weblab-MedLLM-gpt-oss) |
 | 2026-10-05 | llm-jp-4.1 (8b / 32b-a3b / 33b, reasoning effort low / medium / high); sip-jmed-llm-4-33b-dev-1005; SIP-jmed-llm-2 / -3-13b; VLM accuracy by image dependency |
 | 2026-10-04 | First v2 results (official settings per model, rule-based scoring) |
@@ -221,6 +225,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 | DeepSeek-V3.2 | General | official | 0.937 | 0.955 | – | – |
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |
+| Qwen4-35B-A3B | General | official | 0.932 | 0.945 | 0.937 | 0.948 |
 | Qwen3.5-27B | General | official | 0.927 | 0.930 | 0.937 | 0.940 |
 | Qwen3-235B-A22B-Thinking-2507 | General | official | 0.924 | 0.930 | – | – |
 | Qwen3.8-27B | General | official | 0.924 | 0.925 | 0.936 | 0.950 |
@@ -229,6 +234,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 | Qwen3-VL-235B-A22B-Thinking | General | official | 0.923 | 0.922 | 0.933 | 0.922 |
 | Qwen3.5-35B-A3B | General | official | 0.922 | 0.938 | 0.933 | 0.950 |
 | Qwen3.6-27B | General | official | 0.922 | 0.943 | 0.927 | 0.935 |
+| medgemma-2-26B-A4B-it | Medical (MedGemma) | official | 0.918 | 0.925 | 0.925 | 0.932 |
 | Qwen3.6-35B-A3B | General | official | 0.918 | 0.927 | 0.926 | 0.925 |
 | GPT-OSS-Swallow-120B-RL-v0.1 | Japanese | official | 0.915 | 0.953 | – | – |
 | Qwen3-235B-A22B-Instruct-2507 | General | official | 0.913 | 0.920 | – | – |
@@ -280,6 +286,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 | llm-jp-4-8b-thinking | Japanese | greedy | 0.784 | 0.805 | – | – |
 | Llama-3.3-70B-Instruct | General | official | 0.782 | 0.805 | – | – |
 | Qwen3-Swallow-8B-SFT-v0.2 | Japanese | official | 0.782 | 0.795 | – | – |
+| medgemma-2-E4B-it | Medical (MedGemma) | official | 0.781 | 0.782 | 0.793 | 0.777 |
 | Qwen3-30B-A3B (no think) | General | official | 0.779 | 0.797 | – | – |
 | SIP-jmed-llm-3-8x13b-OP-32k-R0.1 | Medical (SIP) | greedy | 0.779 | 0.823 | – | – |
 | Qwen3-4B-Thinking-2507 | General | official | 0.776 | 0.762 | – | – |

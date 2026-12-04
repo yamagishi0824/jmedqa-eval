@@ -12,6 +12,7 @@
 | DeepSeek-V3.2 | General | official | 0.937 | 0.955 | – | – |
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |
+| Qwen4-35B-A3B | General | official | 0.932 | 0.945 | 0.937 | 0.948 |
 | Qwen3.5-27B | General | official | 0.927 | 0.930 | 0.937 | 0.940 |
 | Qwen3-235B-A22B-Thinking-2507 | General | official | 0.924 | 0.930 | – | – |
 | Qwen3.8-27B | General | official | 0.924 | 0.925 | 0.936 | 0.950 |
@@ -20,6 +21,7 @@
 | Qwen3-VL-235B-A22B-Thinking | General | official | 0.923 | 0.922 | 0.933 | 0.922 |
 | Qwen3.5-35B-A3B | General | official | 0.922 | 0.938 | 0.933 | 0.950 |
 | Qwen3.6-27B | General | official | 0.922 | 0.943 | 0.927 | 0.935 |
+| medgemma-2-26B-A4B-it | Medical (MedGemma) | official | 0.918 | 0.925 | 0.925 | 0.932 |
 | Qwen3.6-35B-A3B | General | official | 0.918 | 0.927 | 0.926 | 0.925 |
 | GPT-OSS-Swallow-120B-RL-v0.1 | Japanese | official | 0.915 | 0.953 | – | – |
 | Qwen3-235B-A22B-Instruct-2507 | General | official | 0.913 | 0.920 | – | – |
@@ -71,6 +73,7 @@
 | llm-jp-4-8b-thinking | Japanese | greedy | 0.784 | 0.805 | – | – |
 | Llama-3.3-70B-Instruct | General | official | 0.782 | 0.805 | – | – |
 | Qwen3-Swallow-8B-SFT-v0.2 | Japanese | official | 0.782 | 0.795 | – | – |
+| medgemma-2-E4B-it | Medical (MedGemma) | official | 0.781 | 0.782 | 0.793 | 0.777 |
 | Qwen3-30B-A3B (no think) | General | official | 0.779 | 0.797 | – | – |
 | SIP-jmed-llm-3-8x13b-OP-32k-R0.1 | Medical (SIP) | greedy | 0.779 | 0.823 | – | – |
 | Qwen3-4B-Thinking-2507 | General | official | 0.776 | 0.762 | – | – |

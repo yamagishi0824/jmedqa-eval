@@ -80,6 +80,28 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "official_recommended": False, "prompt_style": "answer_line", "reasoning": "medgemma",
         },
     },
+    # ── MedGemma 2 (google/medgemma-2-{E4B,26B-A4B}-it) ──────────────────────
+    # Gemma 4 based (no architectural changes). Card: "We recommend Gemma 4 default sampling parameters
+    # (temperature=1.0, top_p=0.95, top_k=64)". Thinking via <|think|> (enable_thinking), same delimiters as Gemma 4.
+    # No recommended system prompt.
+    "medgemma2": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": True},
+            "sampling": _GEMMA4_SAMPLING,
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": _TEXT_ONLY,
+            "prompt_style": "answer_line", "reasoning": "gemma4",
+        },
+        "nothink": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": False},
+            "sampling": _GEMMA4_SAMPLING,
+            "max_tokens": 32768, "max_model_len": 36864,
+            "llm_kwargs": _TEXT_ONLY,
+            "prompt_style": "answer_line", "reasoning": "gemma4",
+        },
+    },
     # ── Qwen3.5 (0.8B-122B) ──────────────────────────────────────────────────
     # Card: thinking T=1.0/top_p=0.95/top_k=20/min_p=0/presence_penalty=1.5, non-thinking T=0.7/top_p=0.8/top_k=20/pp=1.5.
     "qwen35": {
@@ -137,6 +159,21 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "sampling": _QWEN_NOTHINK,
             "max_tokens": 32768, "max_model_len": 36864,
             "llm_kwargs": _TEXT_ONLY,
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # ── Qwen4 (Qwen/Qwen4-35B-A3B) ───────────────────────────────────────────
+    # Needs vLLM's dedicated image (vllm/vllm-openai:qwen4); released vLLM wheels (<= 0.34) do not support
+    # Qwen4MoeForConditionalGeneration yet. Card: thinking on by default (reasoning_effort "high"; xhigh|high|low|off),
+    # thinking sampling T=1.0, top_p=0.95, top_k=20, min_p=0, presence_penalty=0 (same as generation_config).
+    # <think>...</think> delimiters (encoding_qwen4.py). No recommended system prompt.
+    "qwen4": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"reasoning_effort": "high"},
+            "sampling": _QWEN_THINK,
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {"trust_remote_code": True},
             "prompt_style": "answer_line", "reasoning": "think_tag",
         },
     },

@@ -34,6 +34,11 @@ Qwen3.8-27B,image only,6,0.1667,0.1667,0.3333,16.7
 Qwen3.8-27B,image question,114,0.5702,0.5175,0.7544,18.4
 Qwen3.8-27B,none,1,1.0,1.0,1.0,0.0
 Qwen3.8-27B,not enough text,167,0.7186,0.6886,0.8443,12.6
+Qwen4-35B-A3B,enough text,656,0.9695,0.9588,0.9527,-1.7
+Qwen4-35B-A3B,image only,6,0.0,0.5,0.3333,33.3
+Qwen4-35B-A3B,image question,114,0.6053,0.5789,0.7807,17.5
+Qwen4-35B-A3B,none,1,1.0,1.0,1.0,0.0
+Qwen4-35B-A3B,not enough text,167,0.7725,0.6766,0.8084,3.6
 DeepSeek-V4.1-Flash,enough text,656,0.9832,0.9832,0.9726,-1.1
 DeepSeek-V4.1-Flash,image only,6,0.0,0.1667,0.5,50.0
 DeepSeek-V4.1-Flash,image question,114,0.5702,0.4737,0.7281,15.8
@@ -274,3 +279,13 @@ medgemma-1.5-4b-it,image only,6,0.0,0.0,0.1667,16.7
 medgemma-1.5-4b-it,image question,114,0.2105,0.2193,0.386,17.5
 medgemma-1.5-4b-it,none,1,0.0,0.0,1.0,100.0
 medgemma-1.5-4b-it,not enough text,167,0.3353,0.3593,0.4072,7.2
+medgemma-2-E4B-it,enough text,656,0.7683,0.7698,0.7973,2.9
+medgemma-2-E4B-it,image only,6,0.0,0.0,0.3333,33.3
+medgemma-2-E4B-it,image question,114,0.3596,0.3421,0.5526,19.3
+medgemma-2-E4B-it,none,1,1.0,1.0,1.0,0.0
+medgemma-2-E4B-it,not enough text,167,0.497,0.509,0.497,0.0
+medgemma-2-26B-A4B-it,enough text,656,0.939,0.9451,0.9375,-0.2
+medgemma-2-26B-A4B-it,image only,6,0.0,0.1667,0.6667,66.7
+medgemma-2-26B-A4B-it,image question,114,0.5702,0.5088,0.7018,13.2
+medgemma-2-26B-A4B-it,none,1,1.0,1.0,1.0,0.0
+medgemma-2-26B-A4B-it,not enough text,167,0.7365,0.6886,0.7725,3.6
