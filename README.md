@@ -211,6 +211,15 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 - **(think) / (no think)**: the original Qwen3 releases (hybrid thinking) are evaluated with thinking on and off.
 - **Sampling**: `official` = the card's recommended values, `greedy` = temperature 0 (no recommendation in the card).
 
+#### Latest update (2026-12-04): Qwen4 and MedGemma 2
+
+- **Qwen4-35B-A3B** (3B active parameters) is above Qwen3.5 / 3.6-35B-A3B and on par with the dense Qwen3.8-27B
+  (0.924), with much shorter reasoning (median 172 tokens; reasoning_effort `high`, the default). Attaching the images
+  adds only +0.5 pt (+0.9 to +1.2 pt for Qwen3.5 / 3.6-35B-A3B and Qwen3.8). It was run with vLLM's dedicated Qwen4 image (see Requirements).
+- **MedGemma 2** (medical tuning of Gemma 4): the E4B model is 1.2 pt above its base model, while the 26B-A4B model is
+  1.9 pt below its base model on these Japanese questions.
+- Each value is a single run with the recommended (sampled) settings; differences of about 1 pt include run-to-run variation.
+
 #### Main runs
 
 | Model | Category | Sampling | All (3,581) | 2026 (400) | With images: all | With images: 2026 |

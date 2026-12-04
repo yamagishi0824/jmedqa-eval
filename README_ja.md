@@ -205,6 +205,15 @@ a. ...
 - **(think) / (no think)**: thinking を切り替えられる無印の Qwen3 は、thinking のオンとオフの両方で評価しています。
 - **Sampling**: `official` = model card の推奨値、`greedy` = temperature 0（model card に推奨が無いモデル）。
 
+#### 最新の更新（2026-12-04）：Qwen4 と MedGemma 2
+
+- **Qwen4-35B-A3B**（1 トークンあたり 3B）は、Qwen3.5 / 3.6-35B-A3B より上で、密なモデルの Qwen3.8-27B（0.924）と同じ水準です。
+  推論はとても短くなっています（中央値 172 トークン、reasoning_effort は既定の `high`）。画像を渡したときの伸びは +0.5 pt と小さく、
+  Qwen3.5 / 3.6-35B-A3B や Qwen3.8（+0.9〜+1.2 pt）より小さめです。vLLM の Qwen4 専用イメージで評価しました（「必要なもの」を参照）。
+- **MedGemma 2**（Gemma 4 を医療向けに追加学習したもの）：日本語の JMedQA では、E4B は元のモデルより 1.2 pt 上、
+  26B-A4B は元のモデルより 1.9 pt 下でした。
+- どの値も推奨値（サンプリングあり）での 1 回の結果です。1 pt 前後の差には、試行ごとのぶれも含まれます。
+
 #### 主な回
 
 | Model | Category | Sampling | All (3,581) | 2026 (400) | With images: all | With images: 2026 |
