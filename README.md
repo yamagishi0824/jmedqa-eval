@@ -202,7 +202,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 
 | Date | Added |
 |---|---|
-| 2026-12-21 | Muse-Glimmer-1.5-30B (text only) |
+| 2026-12-21 | Muse-Glimmer-1.5-30B (text only); Muse-Glimmer-30B (text and with images) |
 | 2026-12-04 | Qwen4-35B-A3B; MedGemma 2 (E4B / 26B-A4B); all on text and with images |
 | 2026-10-17 | DeepSeek-V4.1-Flash-1017; 40 VLMs on text and with images (Qwen3.5, Qwen3.6, Qwen3-VL, InternVL3, InternVL3.5, MedGemma 4b / 1.5-4b); Llama-4 with images; reasoning effort for the gpt-oss derivatives (GPT-OSS-Swallow, Medical-GPT-OSS-Swallow, Weblab-MedLLM-gpt-oss) |
 | 2026-10-05 | llm-jp-4.1 (8b / 32b-a3b / 33b, reasoning effort low / medium / high); sip-jmed-llm-4-33b-dev-1005; SIP-jmed-llm-2 / -3-13b; VLM accuracy by image dependency |
@@ -240,6 +240,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 | Qwen3.6-27B | General | official | 0.922 | 0.943 | 0.927 | 0.935 |
 | medgemma-2-26B-A4B-it | Medical (MedGemma) | official | 0.918 | 0.925 | 0.925 | 0.932 |
 | Qwen3.6-35B-A3B | General | official | 0.918 | 0.927 | 0.926 | 0.925 |
+| Muse-Glimmer-30B | General | official | 0.917 | 0.930 | 0.931 | 0.932 |
 | GPT-OSS-Swallow-120B-RL-v0.1 | Japanese | official | 0.915 | 0.953 | – | – |
 | Qwen3-235B-A22B-Instruct-2507 | General | official | 0.913 | 0.920 | – | – |
 | Llama-4-Maverick-17B-128E-Instruct | General | official | 0.911 | 0.915 | 0.913 | 0.907 |

@@ -191,6 +191,18 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "prompt_style": "answer_line", "reasoning": "muse",
         },
     },
+    # Muse Glimmer 1.0 (meta-models/Muse-Glimmer-30B): same card sampling as 1.5; reasoning strength via the template's
+    # reasoning_strength (default "high"; low / medium / high / xhigh). Same to=self / to=user output as 1.5.
+    "muse_glimmer_v1": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"reasoning_strength": "high"},
+            "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 64},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {},
+            "prompt_style": "answer_line", "reasoning": "muse",
+        },
+    },
     # ── DeepSeek ─────────────────────────────────────────────────────────────
     # V3.2: no Jinja template -> vLLM tokenizer_mode=deepseek_v32. Thinking via chat_template_kwargs. T=1.0/top_p=0.95.
     "deepseek_v32": {

@@ -24,6 +24,7 @@
 | Qwen3.6-27B | General | official | 0.922 | 0.943 | 0.927 | 0.935 |
 | medgemma-2-26B-A4B-it | Medical (MedGemma) | official | 0.918 | 0.925 | 0.925 | 0.932 |
 | Qwen3.6-35B-A3B | General | official | 0.918 | 0.927 | 0.926 | 0.925 |
+| Muse-Glimmer-30B | General | official | 0.917 | 0.930 | 0.931 | 0.932 |
 | GPT-OSS-Swallow-120B-RL-v0.1 | Japanese | official | 0.915 | 0.953 | – | – |
 | Qwen3-235B-A22B-Instruct-2507 | General | official | 0.913 | 0.920 | – | – |
 | Llama-4-Maverick-17B-128E-Instruct | General | official | 0.911 | 0.915 | 0.913 | 0.907 |

@@ -22,6 +22,7 @@ Qwen3.5-35B-A3B,Qwen3.5-35B-A3B,think,General,General,Qwen3.5,official,3581,0.92
 Qwen3.6-27B,Qwen3.6-27B,think,General,General,Qwen3.6,official,3581,0.9221,0.9173,0.9268,0.9997,0.9997,1,1760,325,27,27,0.9425,0.935,vlm
 medgemma-2-26B-A4B-it,medgemma-2-26B-A4B-it,think,Medical,Medical (MedGemma),Gemma 4,official,3581,0.9179,0.9154,0.9246,0.9989,0.9989,3,1077,338,25.2,3.8,0.925,0.9325,"core,gemma"
 Qwen3.6-35B-A3B,Qwen3.6-35B-A3B,think,General,General,Qwen3.6,official,3581,0.9176,0.914,0.9263,0.9994,0.9994,1,1761,266,35,3,0.9275,0.925,vlm
+Muse-Glimmer-30B,Muse-Glimmer-30B,think,General,General,Muse Glimmer,official,3581,0.9171,0.9179,0.9307,0.9997,0.9997,0,1204,116,29.6,29.6,0.93,0.9325,"core,muse"
 GPT-OSS-Swallow-120B-RL-v0.1-effort-high,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9157,0.9059,,0.9986,0.9986,1,492,179,116.8,5.1,0.9325,,"effort,swallow"
 GPT-OSS-Swallow-120B-RL-v0.1,GPT-OSS-Swallow-120B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9148,0.9067,,0.9983,0.9983,1,483,177,116.8,5.1,0.9525,,"baseline,swallow"
 Qwen3-235B-A22B-Instruct-2507,Qwen3-235B-A22B-Instruct-2507,nothink,General,General,Qwen3,official,3581,0.9134,0.907,,1.0,1.0,0,0,445,235.1,22,0.92,,"v1,qwen"
