@@ -9,6 +9,7 @@
 | gemma-4-31B-it | General | official | 0.945 | 0.965 | 0.955 | 0.960 |
 | Qwen3.5-397B-A17B | General | official | 0.944 | 0.940 | 0.959 | 0.950 |
 | GLM-4.7 | General | official | 0.940 | 0.948 | – | – |
+| Muse-Glimmer-1.5-30B | General | official | 0.937 | 0.948 | – | – |
 | DeepSeek-V3.2 | General | official | 0.937 | 0.955 | – | – |
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |

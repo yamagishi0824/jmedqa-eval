@@ -18,6 +18,7 @@
 import argparse
 import csv
 import json
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
@@ -105,13 +106,31 @@ REASONING_TAGS = {
 }
 
 
+_MUSE_REASONING_RE = re.compile(r"to=self<\|message\|>(.*?)(?:<\|eom\|>|$)", re.DOTALL)
+_MUSE_ANSWER_RE = re.compile(r"to=user<\|message\|>(.*?)(?=<\|eot\|>|<\|eom\|>|$)", re.DOTALL)
+
+
+def split_muse(text: str) -> Tuple[str, str, bool]:
+    """Muse Glimmer: reasoning is to=self<|message|>...<|eom|> (possibly several), the final answer is
+    to=user<|message|>...<|eot|> (same delimiters as vLLM's muse_glimmer reasoning parser).
+    Without a to=user block (e.g. truncated), the response is empty and reasoning_closed is False."""
+    reasoning = "\n".join(m.strip() for m in _MUSE_REASONING_RE.findall(text))
+    ans = _MUSE_ANSWER_RE.findall(text)
+    if ans:
+        return reasoning, ans[-1].strip(), True
+    return reasoning, "", False
+
+
 def split_reasoning(text: str, kind: str, thinking_on: bool) -> Tuple[str, str, bool]:
     """Return (reasoning, response, reasoning_closed).
 
     - With a close tag: text before the last close tag is reasoning, the rest is the response.
     - Only an open tag (truncated), or thinking on without a close tag: everything is reasoning, response is empty.
     - No tags and thinking off: everything is the response.
+    - kind "muse": see split_muse.
     """
+    if kind == "muse":
+        return split_muse(text)
     open_tag, close_tag = REASONING_TAGS[kind]
     if close_tag in text:
         head, tail = text.rsplit(close_tag, 1)

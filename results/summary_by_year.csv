@@ -71,6 +71,15 @@ Qwen4-35B-A3B,official,2023,394,0.9086,0.9289
 Qwen4-35B-A3B,official,2024,399,0.9574,0.9599
 Qwen4-35B-A3B,official,2025,400,0.94,0.935
 Qwen4-35B-A3B,official,2026,400,0.945,0.9475
+Muse-Glimmer-1.5-30B,official,2018,399,0.9123,
+Muse-Glimmer-1.5-30B,official,2019,395,0.9443,
+Muse-Glimmer-1.5-30B,official,2020,398,0.9548,
+Muse-Glimmer-1.5-30B,official,2021,400,0.92,
+Muse-Glimmer-1.5-30B,official,2022,396,0.9268,
+Muse-Glimmer-1.5-30B,official,2023,394,0.9315,
+Muse-Glimmer-1.5-30B,official,2024,399,0.9549,
+Muse-Glimmer-1.5-30B,official,2025,400,0.945,
+Muse-Glimmer-1.5-30B,official,2026,400,0.9475,
 Qwen3-235B-A22B-Thinking-2507,official,2018,399,0.8972,
 Qwen3-235B-A22B-Thinking-2507,official,2019,395,0.9139,
 Qwen3-235B-A22B-Thinking-2507,official,2020,398,0.9271,

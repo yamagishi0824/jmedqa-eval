@@ -177,6 +177,20 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "prompt_style": "answer_line", "reasoning": "think_tag",
         },
     },
+    # ── Muse Glimmer (meta-models/Muse-Glimmer-1.5-30B) ─────────────────────────
+    # Card: T=1.0, top_p=0.95, top_k=64; reasoning_effort defaults to "xhigh" (no thinking on/off switch).
+    # Output: to=self<|message|>reasoning<|eom|> then to=user<|message|>answer<|eot|> (reasoning "muse").
+    # EOS tokens are <|end_of_text|> and <|eot|> (not <|eom|>). No recommended system prompt.
+    "muse_glimmer": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"reasoning_effort": "xhigh"},
+            "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 64},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {},
+            "prompt_style": "answer_line", "reasoning": "muse",
+        },
+    },
     # ── DeepSeek ─────────────────────────────────────────────────────────────
     # V3.2: no Jinja template -> vLLM tokenizer_mode=deepseek_v32. Thinking via chat_template_kwargs. T=1.0/top_p=0.95.
     "deepseek_v32": {

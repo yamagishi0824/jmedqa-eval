@@ -54,6 +54,7 @@ bash scripts/setup_env.sh          # .venv を作る（既定は vLLM の +cu129
 - Qwen4（`Qwen/Qwen4-35B-A3B`）は、リリース済みの vLLM（0.34 まで）ではまだ動きません。vLLM の専用イメージ
   `vllm/vllm-openai:qwen4` で評価しました（CUDA 13.2。CUDA 12.x までのドライバでは、イメージ内の forward compatibility
   のライブラリ `/usr/local/cuda/compat` を使います）。
+- Muse-Glimmer-1.5-30B は文章のみで評価しました。vLLM 0.30 の Muse Glimmer の実装は、まだ 1.5 の画像入力に対応していません。
 - gated のリポジトリ（`meta-llama/*`、`google/medgemma-*` など）には `huggingface-cli login` か `HF_TOKEN` が必要です。
 
 ## 環境ごとの設定
@@ -190,10 +191,11 @@ a. ...
 すべての統計値は [`results/`](results/) にあります（VLM の画像依存度別の成績は
 [`results/vision_by_dependency.md`](results/vision_by_dependency.md)）。
 
-**最終更新: 2026-12-04**
+**最終更新: 2026-12-21**
 
 | 日付 | 追加した内容 |
 |---|---|
+| 2026-12-21 | Muse-Glimmer-1.5-30B（文章のみ） |
 | 2026-12-04 | Qwen4-35B-A3B、MedGemma 2（E4B / 26B-A4B）。いずれも文章と画像あり |
 | 2026-10-17 | DeepSeek-V4.1-Flash-1017、VLM 40 本の文章と画像ありの評価（Qwen3.5、Qwen3.6、Qwen3-VL、InternVL3、InternVL3.5、MedGemma 4b / 1.5-4b）、Llama-4 の画像あり、gpt-oss 派生（GPT-OSS-Swallow、Medical-GPT-OSS-Swallow、Weblab-MedLLM-gpt-oss）の reasoning effort |
 | 2026-10-05 | llm-jp-4.1（8b / 32b-a3b / 33b、reasoning effort low / medium / high）、sip-jmed-llm-4-33b-dev-1005、SIP-jmed-llm-2 / -3-13b、VLM の画像依存度別の成績 |
@@ -216,6 +218,7 @@ a. ...
 | gemma-4-31B-it | General | official | 0.945 | 0.965 | 0.955 | 0.960 |
 | Qwen3.5-397B-A17B | General | official | 0.944 | 0.940 | 0.959 | 0.950 |
 | GLM-4.7 | General | official | 0.940 | 0.948 | – | – |
+| Muse-Glimmer-1.5-30B | General | official | 0.937 | 0.948 | – | – |
 | DeepSeek-V3.2 | General | official | 0.937 | 0.955 | – | – |
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |

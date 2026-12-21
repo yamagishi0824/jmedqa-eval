@@ -56,6 +56,8 @@ Hardware notes:
 - Qwen4 (`Qwen/Qwen4-35B-A3B`) is not supported by the released vLLM wheels (≤ 0.34) yet; it was run with vLLM's
   dedicated image `vllm/vllm-openai:qwen4` (CUDA 13.2; on CUDA 12.x drivers, use the forward-compatibility
   libraries in the image, `/usr/local/cuda/compat`).
+- Muse-Glimmer-1.5-30B was evaluated on text only: vLLM 0.30's Muse Glimmer implementation does not handle the
+  image inputs of version 1.5 yet.
 - Gated repositories (e.g. `meta-llama/*`, `google/medgemma-*`) need `huggingface-cli login` or `HF_TOKEN`.
 
 ## Configuration
@@ -196,10 +198,11 @@ Accuracy of the models evaluated so far (rule-based scoring, original question t
 more models are evaluated; full statistics are in [`results/`](results/) (VLMs by `image_dependency`:
 [`results/vision_by_dependency.md`](results/vision_by_dependency.md)).
 
-**Last updated: 2026-12-04**
+**Last updated: 2026-12-21**
 
 | Date | Added |
 |---|---|
+| 2026-12-21 | Muse-Glimmer-1.5-30B (text only) |
 | 2026-12-04 | Qwen4-35B-A3B; MedGemma 2 (E4B / 26B-A4B); all on text and with images |
 | 2026-10-17 | DeepSeek-V4.1-Flash-1017; 40 VLMs on text and with images (Qwen3.5, Qwen3.6, Qwen3-VL, InternVL3, InternVL3.5, MedGemma 4b / 1.5-4b); Llama-4 with images; reasoning effort for the gpt-oss derivatives (GPT-OSS-Swallow, Medical-GPT-OSS-Swallow, Weblab-MedLLM-gpt-oss) |
 | 2026-10-05 | llm-jp-4.1 (8b / 32b-a3b / 33b, reasoning effort low / medium / high); sip-jmed-llm-4-33b-dev-1005; SIP-jmed-llm-2 / -3-13b; VLM accuracy by image dependency |
@@ -222,6 +225,7 @@ more models are evaluated; full statistics are in [`results/`](results/) (VLMs b
 | gemma-4-31B-it | General | official | 0.945 | 0.965 | 0.955 | 0.960 |
 | Qwen3.5-397B-A17B | General | official | 0.944 | 0.940 | 0.959 | 0.950 |
 | GLM-4.7 | General | official | 0.940 | 0.948 | – | – |
+| Muse-Glimmer-1.5-30B | General | official | 0.937 | 0.948 | – | – |
 | DeepSeek-V3.2 | General | official | 0.937 | 0.955 | – | – |
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |

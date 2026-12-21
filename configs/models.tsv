@@ -19,6 +19,7 @@ gemma-4-31B-it	google/gemma-4-31B-it	gemma4	think	8	auto	-	1	core,gemma	General	
 Qwen3.8-Flash-Next	Qwen/Qwen3.8-Flash-Next	qwen36	think	8	auto	-	1	core,qwen	General	General	Qwen3.8	180	6
 Qwen3.8-27B	Qwen/Qwen3.8-27B	qwen36	think	8	auto	-	1	core,qwen	General	General	Qwen3.8	27.8	27.8
 Qwen4-35B-A3B	Qwen/Qwen4-35B-A3B	qwen4	think	8	auto	-	1	core,qwen	General	General	Qwen4	35.0	3.0
+Muse-Glimmer-1.5-30B	meta-models/Muse-Glimmer-1.5-30B	muse_glimmer	think	8	auto	-	0	core,muse	General	General	Muse Glimmer	29.6	29.6
 Qwen3-235B-A22B-Thinking-2507	Qwen/Qwen3-235B-A22B-Thinking-2507	qwen3_2507	think	8	auto	-	0	core,qwen,baseline	General	General	Qwen3	235.1	22
 Qwen3-235B-A22B-Thinking-2507	Qwen/Qwen3-235B-A22B-Thinking-2507	qwen3_2507	think	8	greedy	-	0	t0cmp	General	General	Qwen3	235.1	22
 Qwen3-235B-A22B-Instruct-2507	Qwen/Qwen3-235B-A22B-Instruct-2507	qwen3_2507	nothink	8	auto	-	0	v1,qwen	General	General	Qwen3	235.1	22
