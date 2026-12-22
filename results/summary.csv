@@ -11,6 +11,8 @@ DeepSeek-V3.2,DeepSeek-V3.2,think,General,General,DeepSeek,official,3581,0.9374,
 Qwen3.5-122B-A10B,Qwen3.5-122B-A10B,think,General,General,Qwen3.5,official,3581,0.9374,0.9319,0.9486,1.0,1.0,0,2107,418,122,10,0.9475,0.9525,vlm
 gemma-4-26B-A4B-it,gemma-4-26B-A4B-it,think,General,General,Gemma 4,official,3581,0.9366,0.9333,0.9486,0.9997,0.9997,1,1470,383,25.8,3.8,0.95,0.95,"core,gemma"
 Qwen4-35B-A3B,Qwen4-35B-A3B,think,General,General,Qwen4,official,3581,0.9319,0.9249,0.9366,0.998,0.998,7,172,273,35.0,3.0,0.945,0.9475,"core,qwen"
+edama-petit-0.1-31b-a3b,edama-petit-0.1-31b-a3b,think,Japanese,Japanese,edama,official,3581,0.9302,0.9226,,0.9994,0.9994,2,180,34,31.2,3.2,0.9375,,"core,edama"
+NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,think,General,General,Nemotron 3.5,official,3581,0.9271,0.9235,0.9361,0.9961,0.9961,14,719,102,120,12,0.9475,0.9475,"core,nemotron"
 Qwen3.5-27B,Qwen3.5-27B,think,General,General,Qwen3.5,official,3581,0.9266,0.924,0.9372,0.9997,0.9997,0,2060,393,27,27,0.93,0.94,vlm
 Qwen3-235B-A22B-Thinking-2507,Qwen3-235B-A22B-Thinking-2507,think,General,General,Qwen3,official,3581,0.9243,0.9226,,1.0,1.0,0,913,314,235.1,22,0.93,,"core,qwen,baseline"
 Qwen3.8-27B,Qwen3.8-27B,think,General,General,Qwen3.8,official,3581,0.924,0.9207,0.9363,0.9992,0.9992,3,714,120,27.8,27.8,0.925,0.95,"core,qwen"
@@ -37,6 +39,7 @@ Medical-GPT-OSS-Swallow-120B,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical 
 Qwen3-VL-235B-A22B-Instruct,Qwen3-VL-235B-A22B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.9017,0.8944,0.9081,0.9994,0.9997,1,0,406,236,22,0.9175,0.9075,vlm
 GPT-OSS-Swallow-120B-SFT-v0.1,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.9011,0.8903,,0.9953,0.9983,0,248,63,116.8,5.1,0.9425,,"v1,swallow"
 Medical-GPT-OSS-Swallow-120B-effort-low,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical (NEDO),gpt-oss,official,3581,0.8997,0.8911,,0.9972,0.998,0,311,103,116.8,5.1,0.925,,effort
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,NVIDIA-Nemotron-3-Super-120B-A12B-BF16,think,General,General,Nemotron 3,official,3581,0.8989,0.8905,,0.9989,0.9989,2,548,3,120,12,0.915,,"core,nemotron"
 GPT-OSS-Swallow-120B-SFT-v0.1-effort-high,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8967,0.8866,,0.9964,0.9986,0,253,64,116.8,5.1,0.9275,,"effort,swallow"
 GPT-OSS-Swallow-120B-SFT-v0.1-effort-low,GPT-OSS-Swallow-120B-SFT-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8961,0.8877,,0.995,0.9978,0,224,63,116.8,5.1,0.9375,,"effort,swallow"
 Medical-GPT-OSS-Swallow-120B-effort-high,Medical-GPT-OSS-Swallow-120B,think,Medical,Medical (NEDO),gpt-oss,official,3581,0.895,0.8908,,0.9964,0.9972,1,341,108,116.8,5.1,0.9075,,effort
@@ -51,7 +54,9 @@ Qwen3-Swallow-32B-RL-v0.2,Qwen3-Swallow-32B-RL-v0.2,think,Japanese,Japanese,Qwen
 Qwen3-VL-30B-A3B-Thinking,Qwen3-VL-30B-A3B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.8796,0.8769,0.8849,0.9983,1.0,0,1207,285,31.1,3.0,0.92,0.9125,vlm
 llm-jp-4.1-33b-thinking-effort-high,llm-jp-4.1-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8791,0.8757,,0.9933,0.9933,12,963,3,33.2,33.2,0.8975,,"effort,llmjp"
 Qwen3-30B-A3B-Thinking-2507,Qwen3-30B-A3B-Thinking-2507,think,General,General,Qwen3,official,3581,0.8757,0.8718,,1.0,1.0,0,1069,300,30.5,3.3,0.8725,,"compare,v1,qwen"
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16,think,General,General,Nemotron 3.5,official,3581,0.8743,0.8721,0.8634,0.9897,0.9897,37,771,124,74,9,0.915,0.8975,"core,nemotron"
 llm-jp-4.1-33b-thinking,llm-jp-4.1-33b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.8741,0.8729,,0.9958,0.9958,0,273,7,33.2,33.2,0.915,,llmjp
+NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,think,General,General,Nemotron 3.5,official,3581,0.8718,0.8685,,0.9986,0.9986,0,1380,189,30,3,0.88,,"core,nemotron"
 Qwen3-Swallow-30B-A3B-RL-v0.2,Qwen3-Swallow-30B-A3B-RL-v0.2,think,Japanese,Japanese,Qwen3,official,3581,0.8715,0.8685,,0.9969,0.9986,4,464,131,30.5,3.3,0.905,,"baseline,swallow"
 GPT-OSS-Swallow-20B-RL-v0.1-effort-high,GPT-OSS-Swallow-20B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8679,0.8615,,0.9891,0.9911,35,660,120,20.9,3.6,0.89,,"effort,swallow"
 GPT-OSS-Swallow-20B-RL-v0.1,GPT-OSS-Swallow-20B-RL-v0.1,think,Japanese,Japanese,gpt-oss,official,3581,0.8674,0.8643,,0.9897,0.9916,30,657,118,20.9,3.6,0.8875,,"v1,swallow"
@@ -101,11 +106,13 @@ Qwen3-Swallow-8B-SFT-v0.2,Qwen3-Swallow-8B-SFT-v0.2,think,Japanese,Japanese,Qwen
 medgemma-2-E4B-it,medgemma-2-E4B-it,think,Medical,Medical (MedGemma),Gemma 4,official,3581,0.7808,0.7819,0.7928,0.9925,0.9933,4,1960,408,8.0,4.5,0.7825,0.7775,"core,gemma"
 Qwen3-30B-A3B-nothink,Qwen3-30B-A3B (no think),nothink,General,General,Qwen3,official,3581,0.7788,0.7749,,0.986,0.9888,5,0,374,30.5,3.3,0.7975,,"baseline_nothink,compare,qwen"
 SIP-jmed-llm-3-8x13b-OP-32k-R0.1,SIP-jmed-llm-3-8x13b-OP-32k-R0.1,nothink,Medical,Medical (SIP),SIP-jmed-3,greedy,3581,0.7788,0.7643,,0.5004,0.983,0,549,7,73.2,22,0.8225,,"core,sip"
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,think,General,General,Nemotron 3,official,3581,0.778,0.7727,,0.9631,0.9757,2,3219,5,31.6,3.2,0.8,,"core,nemotron"
 Qwen3-4B-Thinking-2507,Qwen3-4B-Thinking-2507,think,General,General,Qwen3,official,3581,0.7758,0.7749,,0.9997,0.9997,1,2289,382,4.0,4.0,0.7625,,"v1,qwen"
 gemma-4-E4B-it,gemma-4-E4B-it,think,General,General,Gemma 4,official,3581,0.7688,0.7668,0.7727,0.9779,0.9894,0,891,420,8.0,4.5,0.7925,0.795,"core,gemma"
 Qwen3-VL-4B-Thinking,Qwen3-VL-4B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.7651,0.7638,0.7685,1.0,1.0,0,2509,284,4.4,4.4,0.7675,0.77,vlm
 llm-jp-4-32b-a3b-thinking-effort-low,llm-jp-4-32b-a3b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7632,0.7601,,0.8827,0.9983,1,61,3,32,3,0.815,,"effort,llmjp"
 llm-jp-4.1-8b-thinking-effort-low,llm-jp-4.1-8b-thinking,think,Japanese,Japanese,llm-jp-4,greedy,3581,0.7615,0.7607,,0.9997,0.9997,0,68,15,8.6,8.6,0.8075,,"effort,llmjp"
+NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,NVIDIA-Nemotron-3.5-Bolt-E4B-BF16,think,General,General,Nemotron 3.5,official,3581,0.7529,0.761,0.7649,0.9056,0.9492,0,710,271,8.0,4.5,0.7925,0.7925,"core,nemotron"
 SIP-jmed-llm-2-8x13b-OP-instruct,SIP-jmed-llm-2-8x13b-OP-instruct,nothink,Medical,Medical (SIP),SIP-jmed-2,greedy,3581,0.745,0.7459,,0.7855,0.9832,0,0,3,73.2,22,0.765,,"v1,sip"
 gemma-3-27b-it,gemma-3-27b-it,nothink,General,General,Gemma 3,greedy,3581,0.7442,0.7367,,0.998,0.998,2,0,285,27.4,27.4,0.7875,,t0cmp
 gemma-3-27b-it,gemma-3-27b-it,nothink,General,General,Gemma 3,official,3581,0.7428,0.74,0.7484,0.9983,0.9983,0,0,287,27.4,27.4,0.79,0.79,"baseline,gemma"
@@ -125,12 +132,14 @@ llm-jp-4-8b-instruct,llm-jp-4-8b-instruct,nothink,Japanese,Japanese,llm-jp-4,gre
 Qwen3-VL-4B-Instruct,Qwen3-VL-4B-Instruct,nothink,General,General,Qwen3-VL-Instruct,official,3581,0.6373,0.6356,0.6375,0.9617,0.9768,121,0,470,4.4,4.4,0.655,0.64,vlm
 gemma-4-E2B-it,gemma-4-E2B-it,think,General,General,Gemma 4,official,3581,0.6345,0.6454,0.6386,0.9651,0.9916,1,855,225,5.1,2.3,0.685,0.6975,"core,gemma"
 Qwen3.5-2B,Qwen3.5-2B,think,General,General,Qwen3.5,official,3581,0.6286,0.6314,0.5934,0.9911,0.995,1,5500,326,2,2,0.635,0.62,vlm
+NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,think,General,General,Nemotron 3.5,official,3581,0.6152,0.6132,0.6149,0.9056,0.9687,0,835,3,5.1,2.3,0.6375,0.6375,"core,nemotron"
 llm-jp-3.1-8x13b-instruct4,llm-jp-3.1-8x13b-instruct4,nothink,Japanese,Japanese,SIP-jmed-3,greedy,3581,0.5945,0.5923,,0.3605,0.9966,2,0,1,73.2,22,0.63,,llmjp
 InternVL3-8B,InternVL3-8B,nothink,General,General,InternVL3,greedy,3581,0.57,0.5646,0.5702,0.9852,0.9858,49,0,286,7.9,7.9,0.575,0.6,vlm
 Qwen3-VL-2B-Thinking,Qwen3-VL-2B-Thinking,think,General,General,Qwen3-VL-Thinking,official,3581,0.5588,0.5512,0.5479,0.9972,0.9972,4,4267,405,2.1,2.1,0.575,0.565,vlm
 InternVL3-9B,InternVL3-9B,nothink,General,General,InternVL3,greedy,3581,0.5448,0.5451,0.5532,0.9975,0.998,5,0,3,9.1,9.1,0.59,0.6075,vlm
 InternVL3_5-4B,InternVL3_5-4B,think,General,General,InternVL3.5,official,3581,0.5387,0.5281,0.5423,0.7261,0.7261,977,2355,201,4.7,4.7,0.5675,0.5725,vlm
 medgemma-1.5-4b-it,medgemma-1.5-4b-it,think,Medical,Medical (MedGemma),Gemma 3,greedy,3581,0.5314,0.5328,0.5518,0.7495,0.8749,392,983,13,4.3,4.3,0.575,0.6,vlm
+NVIDIA-Nemotron-3-Nano-4B-BF16,NVIDIA-Nemotron-3-Nano-4B-BF16,think,General,General,Nemotron 3,official,3581,0.5244,0.5417,,0.9978,0.9986,0,1269,4,4.0,4.0,0.5375,,"core,nemotron"
 llm-jp-3.1-13b-instruct4,llm-jp-3.1-13b-instruct4,nothink,Japanese,Japanese,SIP-jmed-3,greedy,3581,0.4951,0.4982,,0.9732,0.9802,5,0,281,13.7,13.7,0.53,,"v1,llmjp"
 medgemma-4b-it,medgemma-4b-it,think,Medical,Medical (MedGemma),Gemma 3,greedy,3581,0.4865,0.4915,0.4923,0.9846,0.9849,52,0,207,4.3,4.3,0.56,0.555,vlm
 gemma-3-4b-it,gemma-3-4b-it,nothink,General,General,Gemma 3,official,3581,0.4298,0.4278,0.4261,0.9961,0.9961,1,0,229,4.3,4.3,0.5,0.4825,"baseline,gemma"

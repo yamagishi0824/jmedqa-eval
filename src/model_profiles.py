@@ -203,6 +203,68 @@ PROFILES: Dict[str, Dict[str, Dict[str, Any]]] = {
             "prompt_style": "answer_line", "reasoning": "muse",
         },
     },
+    # edama-petit-0.1-31b-a3b (third-intelligence; NemotronH, 31.2B / 3.2B active, Japanese and English). Card: T=1.0 /
+    # top_p 0.95 / top_k 20 / presence_penalty 0; thinking budget 32,768 tokens, and if thinking has not ended, append
+    # "\n</think>\n\n" and generate the answer with up to 4,096 tokens (think_budget); 64K context; default system line kept.
+    "edama": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {},
+            "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "presence_penalty": 0.0},
+            "max_tokens": 32768, "max_model_len": 65536,
+            "think_budget": {"close": "\n</think>\n\n", "answer_max_tokens": 4096},
+            "llm_kwargs": {"trust_remote_code": True},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # ── NVIDIA Nemotron ──────────────────────────────────────────────────────
+    # Nemotron 3 / 3.5 (NemotronH): template enable_thinking (default True), <think>...</think>. Reasoning: T=1.0 /
+    # top_p 0.95 (Nano 30B-A3B: top_p 1.0 per its generation_config). The optional reasoning budget is not used.
+    "nemotron3": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": True},
+            "sampling": {"temperature": 1.0, "top_p": 0.95},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {"trust_remote_code": True},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    "nemotron3_nano30b": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": True},
+            "sampling": {"temperature": 1.0, "top_p": 1.0},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {"trust_remote_code": True},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
+    # Nemotron 3.5 Bolt E2B / E4B: Gemma 4 architecture (images, 65,536 context). enable_thinking defaults to False, so
+    # True is passed (card). T=1.0 / top_p 0.95 / top_k 64 (generation_config). Gemma 4 delimiters.
+    "nemotron35_bolt_e": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": True},
+            "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 64},
+            "max_tokens": 57344, "max_model_len": 65536,
+            "llm_kwargs": _TEXT_ONLY,
+            "prompt_style": "answer_line", "reasoning": "gemma4",
+        },
+    },
+    # Nemotron 3.5 Bolt 74B-A9B / Super-VL 120B-A12B (NemotronH_Omni_Reasoning_V3, images): enable_thinking default True.
+    # Card: text T=1.0 / top_p 0.95; with images T=0.6 / top_p 0.95 (sampling_image).
+    "nemotron35_omni": {
+        "think": {
+            "system_prompt": None,
+            "chat_template_kwargs": {"enable_thinking": True},
+            "sampling": {"temperature": 1.0, "top_p": 0.95},
+            "sampling_image": {"temperature": 0.6, "top_p": 0.95},
+            "max_tokens": 65536, "max_model_len": 69632,
+            "llm_kwargs": {"trust_remote_code": True},
+            "prompt_style": "answer_line", "reasoning": "think_tag",
+        },
+    },
     # ── DeepSeek ─────────────────────────────────────────────────────────────
     # V3.2: no Jinja template -> vLLM tokenizer_mode=deepseek_v32. Thinking via chat_template_kwargs. T=1.0/top_p=0.95.
     "deepseek_v32": {

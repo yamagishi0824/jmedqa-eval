@@ -14,6 +14,8 @@
 | Qwen3.5-122B-A10B | General | official | 0.937 | 0.948 | 0.949 | 0.953 |
 | gemma-4-26B-A4B-it | General | official | 0.937 | 0.950 | 0.949 | 0.950 |
 | Qwen4-35B-A3B | General | official | 0.932 | 0.945 | 0.937 | 0.948 |
+| edama-petit-0.1-31b-a3b | Japanese | official | 0.930 | 0.938 | – | – |
+| NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 | General | official | 0.927 | 0.948 | 0.936 | 0.948 |
 | Qwen3.5-27B | General | official | 0.927 | 0.930 | 0.937 | 0.940 |
 | Qwen3-235B-A22B-Thinking-2507 | General | official | 0.924 | 0.930 | – | – |
 | Qwen3.8-27B | General | official | 0.924 | 0.925 | 0.936 | 0.950 |
@@ -34,6 +36,7 @@
 | Medical-GPT-OSS-Swallow-120B | Medical (NEDO) | official | 0.902 | 0.920 | – | – |
 | Qwen3-VL-235B-A22B-Instruct | General | official | 0.902 | 0.917 | 0.908 | 0.907 |
 | GPT-OSS-Swallow-120B-SFT-v0.1 | Japanese | official | 0.901 | 0.943 | – | – |
+| NVIDIA-Nemotron-3-Super-120B-A12B-BF16 | General | official | 0.899 | 0.915 | – | – |
 | Qwen3-VL-32B-Thinking | General | official | 0.894 | 0.907 | 0.907 | 0.910 |
 | Qwen3.5-9B | General | official | 0.887 | 0.892 | 0.888 | 0.887 |
 | gemma-4-12B-it | General | official | 0.886 | 0.882 | 0.896 | 0.885 |
@@ -42,7 +45,9 @@
 | Qwen3-Swallow-32B-RL-v0.2 | Japanese | official | 0.881 | 0.882 | – | – |
 | Qwen3-VL-30B-A3B-Thinking | General | official | 0.880 | 0.920 | 0.885 | 0.912 |
 | Qwen3-30B-A3B-Thinking-2507 | General | official | 0.876 | 0.873 | – | – |
+| NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16 | General | official | 0.874 | 0.915 | 0.863 | 0.897 |
 | llm-jp-4.1-33b-thinking | Japanese | greedy | 0.874 | 0.915 | – | – |
+| NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 | General | official | 0.872 | 0.880 | – | – |
 | Qwen3-Swallow-30B-A3B-RL-v0.2 | Japanese | official | 0.872 | 0.905 | – | – |
 | GPT-OSS-Swallow-20B-RL-v0.1 | Japanese | official | 0.867 | 0.887 | – | – |
 | Qwen3-Swallow-32B-SFT-v0.2 | Japanese | official | 0.866 | 0.875 | – | – |
@@ -78,9 +83,11 @@
 | medgemma-2-E4B-it | Medical (MedGemma) | official | 0.781 | 0.782 | 0.793 | 0.777 |
 | Qwen3-30B-A3B (no think) | General | official | 0.779 | 0.797 | – | – |
 | SIP-jmed-llm-3-8x13b-OP-32k-R0.1 | Medical (SIP) | greedy | 0.779 | 0.823 | – | – |
+| NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 | General | official | 0.778 | 0.800 | – | – |
 | Qwen3-4B-Thinking-2507 | General | official | 0.776 | 0.762 | – | – |
 | gemma-4-E4B-it | General | official | 0.769 | 0.792 | 0.773 | 0.795 |
 | Qwen3-VL-4B-Thinking | General | official | 0.765 | 0.767 | 0.768 | 0.770 |
+| NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 | General | official | 0.753 | 0.792 | 0.765 | 0.792 |
 | SIP-jmed-llm-2-8x13b-OP-instruct | Medical (SIP) | greedy | 0.745 | 0.765 | – | – |
 | gemma-3-27b-it | General | official | 0.743 | 0.790 | 0.748 | 0.790 |
 | SIP-jmed-llm-3-8x13b-AC-32k-instruct | Medical (SIP) | greedy | 0.743 | 0.782 | – | – |
@@ -97,12 +104,14 @@
 | Qwen3-VL-4B-Instruct | General | official | 0.637 | 0.655 | 0.637 | 0.640 |
 | gemma-4-E2B-it | General | official | 0.634 | 0.685 | 0.639 | 0.698 |
 | Qwen3.5-2B | General | official | 0.629 | 0.635 | 0.593 | 0.620 |
+| NVIDIA-Nemotron-3.5-Bolt-E2B-BF16 | General | official | 0.615 | 0.637 | 0.615 | 0.637 |
 | llm-jp-3.1-8x13b-instruct4 | Japanese | greedy | 0.595 | 0.630 | – | – |
 | InternVL3-8B | General | greedy | 0.570 | 0.575 | 0.570 | 0.600 |
 | Qwen3-VL-2B-Thinking | General | official | 0.559 | 0.575 | 0.548 | 0.565 |
 | InternVL3-9B | General | greedy | 0.545 | 0.590 | 0.553 | 0.608 |
 | InternVL3_5-4B | General | official | 0.539 | 0.568 | 0.542 | 0.573 |
 | medgemma-1.5-4b-it | Medical (MedGemma) | greedy | 0.531 | 0.575 | 0.552 | 0.600 |
+| NVIDIA-Nemotron-3-Nano-4B-BF16 | General | official | 0.524 | 0.537 | – | – |
 | llm-jp-3.1-13b-instruct4 | Japanese | greedy | 0.495 | 0.530 | – | – |
 | medgemma-4b-it | Medical (MedGemma) | greedy | 0.486 | 0.560 | 0.492 | 0.555 |
 | gemma-3-4b-it | General | official | 0.430 | 0.500 | 0.426 | 0.482 |

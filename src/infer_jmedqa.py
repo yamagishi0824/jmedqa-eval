@@ -196,6 +196,8 @@ def main() -> None:
     image_root = None
     if args.with_images:
         image_root = Path(args.with_images).resolve()
+        if prof.get("sampling_image") and prof.get("sampling_mode") == "official":
+            prof["sampling"] = dict(prof["sampling_image"])  # card values for image input
         rows = [r for r in rows if r.get("question_variant") == "original" and json.loads(r.get("image_paths_json") or "{}")]
         for r in rows:
             r["question_variant"] = "original_image"
@@ -273,6 +275,18 @@ def main() -> None:
         for i in range(len(rows))
     ]
     outs = llm.chat(conversations, sampling, chat_template=prof.get("chat_template"), chat_template_kwargs=ctk, use_tqdm=True)
+    tb = prof.get("think_budget")
+    if tb:  # thinking budget: close unfinished thinking and generate the answer with a separate token budget
+        idx = [j for j, o in enumerate(outs) if o.outputs and o.outputs[0].finish_reason == "length" and tb["close"].strip() not in o.outputs[0].text]
+        if idx:
+            sp2 = [SamplingParams(max_tokens=tb["answer_max_tokens"], seed=sampling[j].seed + 7919, skip_special_tokens=False, **prof["sampling"]) for j in idx]
+            outs2 = llm.generate([outs[j].prompt + outs[j].outputs[0].text + tb["close"] for j in idx], sp2, use_tqdm=True)
+            for j, o2 in zip(idx, outs2):
+                c, c2 = outs[j].outputs[0], o2.outputs[0]
+                c.text = c.text + tb["close"] + c2.text
+                c.token_ids = list(c.token_ids) + list(c2.token_ids)
+                c.finish_reason = "forced_" + str(c2.finish_reason)
+        print(f"[INFO] think_budget: forced close {len(idx)} / {len(outs)}")
 
     light_records: List[Dict[str, Any]] = []
     n_trunc = 0
